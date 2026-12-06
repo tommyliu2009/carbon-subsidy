@@ -31,8 +31,9 @@ MAX_BYTES = 6_000_000
 
 # ───────────── 關鍵字規則 ─────────────
 # 單詞白名單：標題含任一即收（官方名稱：溫室氣體管理基金，依《氣候變遷因應法》第32條；沒有「氣候變遷基金」這個名稱）
-SINGLE = ['碳費', '溫室氣體管理基金', '自主減量', '減碳補助', '淨零補助', '碳盤查', '盤查補助', '碳定價', '減量額度',
-          '氣候變遷因應法', '氣候署', '氣候變遷署', '低碳補助', '低碳轉型補助', '碳費費率']
+SINGLE = ['碳費', '溫室氣體管理基金', '自主減量', '減碳補助', '淨零補助', '盤查補助', '碳定價', '減量額度',
+          '氣候變遷因應法', '低碳補助', '低碳轉型補助', '碳費費率']
+WEAK = ['碳盤查', '氣候署', '氣候變遷署']
 # 組合規則：(減碳類詞) 與 (補助類詞) 同時出現
 COMBO_A = ['淨零', '減碳', '節能減碳', '溫室氣體', '碳排']   # 「低碳」太泛（低碳飲食、低碳製劑…），只收 SINGLE 內的「低碳補助」「低碳轉型補助」
 COMBO_B = ['補助', '補（捐）助', '補(捐)助', '獎勵', '貸款', '徵件', '經費', '利息補貼', '信用保證']
@@ -48,9 +49,9 @@ GROUPS = [
 EXCLUDE = ['運動', '體育', '球賽', '棒球', '籃球', '足球', '羽球', '奧運', '演唱會', '偶像', '藝人', '八卦', '影視', '電影', '綜藝',
            '星座', '運勢', '彩券', '樂透', '選舉', '投開票', '開票', '候選人', '當選', '政見', '罷免', '民調', '開箱', '食譜', '美食',
            '減肥', '低碳飲食', '生酮', '減脂', '徵才', '招考',
-           '股價', '個股', '投資網誌', '研習', '外訓', '訓練補助', '訓練費', '課程']   # 末行：與碳費／基金無關的職訓、教師研習、個股訊息
-# 本站規則：不得出現的字串（姓名規則、聯智隔離規則）
-FORBIDDEN = ['劉靜渡', '劉顧問', '聯智', '第二大腦', '2ndbrain', 'renhe74123', '891tcxhu']
+           '樂園', '知識競賽', '親子', '股價', '個股', '投資網誌', '研習', '外訓', '訓練補助', '訓練費', '課程']   # 末行：與碳費／基金無關的職訓、教師研習、個股訊息
+# 本站規則：不得出現的字串（姓名與隔離規則）
+FORBIDDEN = ['\u5289\u975c\u6e21', '\u5289\u9867\u554f', '\u806f\u667a', '\u7b2c\u4e8c\u5927\u8166', '2ndbrain', 'renhe74123', '891tcxhu']  # 以跳脫碼書寫，避免公開 repo 內文出現姓名
 URL_IN_TITLE = re.compile(r'https?://|www\.', re.I)
 FILEISH = re.compile(r'\.(?:pdf|docx?|xlsx?|pptx?|zip|csv)\b|pdf', re.I)
 GARBLE = re.compile(r'�|Ã.|â€|ï¼|ã€')
@@ -160,6 +161,9 @@ def match_keywords(title):
     hits = [k for k in SINGLE if k in title]
     if any(a in title for a in COMBO_A) and any(b in title for b in COMBO_B):
         hits += [a for a in COMBO_A if a in title] + [b for b in COMBO_B if b in title and '補助' in b]
+    # 泛詞（碳盤查、氣候署）須與補助類詞同時出現才收，避免活動、競賽、產品宣傳
+    if any(w in title for w in WEAK) and any(b in title for b in COMBO_B):
+        hits += [w for w in WEAK if w in title]
     seen, out = set(), []
     for k in hits:
         if k not in seen: seen.add(k); out.append(k)
@@ -265,6 +269,8 @@ def main():
     items = [{'title': x['title'], 'media': x['media'], 'date': x['date'], 'url': x['url'], 'keywords': x['keywords'], 'topics': x['topics'],
               'source_id': x.get('source_id', '')} for x in uniq[:KEEP_MAX]]
     ok_any = any(s['ok'] for s in status.values())
+    if not ok_any:   # 全部來源失敗：保留上次資料不動（含新聞清單），只印警告
+        print('[警告] 所有來源都失敗，保留上次資料、不改檔', file=sys.stderr); return
     out = {'updated_at': now.isoformat(timespec='seconds') if ok_any else old.get('updated_at', ''),
            'last_run_at': now.isoformat(timespec='seconds'), 'keep_days': KEEP_DAYS, 'rejected_by_rule': rejected, 'per_source': status, 'items': items,
            '_說明': '以規則（RSS／網頁解析＋標題關鍵字白名單）收集，未使用 AI。只存標題、媒體、日期、連結與命中關鍵字，不抓全文。'}
