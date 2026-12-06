@@ -3,6 +3,7 @@
 
 用法：
     python3 scripts/fetch_news.py     # （可選）更新官方公告 data/news.json
+    python3 scripts/fetch_press.py    # （可選）更新新聞區 data/press.json
     python3 scripts/build_data.py     # 更新 data/subsidies.json
     CARBON_CONTACT_EMAIL=<對外聯絡信箱> python3 build.py     # 產生全部 HTML 與 robots.txt 等
     python3 /workspace/shared-data/ga_inject.py /workspace/carbon-subsidy   # 補 GA（模板已內建，此為保險）
@@ -58,6 +59,7 @@ def load(p):
 
 SUBS = load('data/subsidies.json')
 NEWS = load('data/news.json') if os.path.exists(os.path.join(ROOT, 'data/news.json')) else {'items': [], 'per_source': {}, 'updated_at': ''}
+PRESS = load('data/press.json') if os.path.exists(os.path.join(ROOT, 'data/press.json')) else {'items': [], 'per_source': {}, 'updated_at': ''}
 FEE = load('data/carbon_fee.json')
 SRC = load('data/sources.json')
 EXCL = load('data/excluded.json')
@@ -71,7 +73,7 @@ AD = f'<div class="ad"><div class="ad-name">仁禾管理顧問</div><div class="
 CONSULT_URL = 'https://web18.subsidyking.tw/'
 CTA = (f'<div class="cta"><a class="btn primary" href="{CONSULT_URL}" target="_blank" rel="noopener">找顧問協助申請 ↗</a>'
        f'<a class="btn" href="mailto:{EMAIL}">寄信諮詢</a></div>')
-NAV = [('index.html', '首頁'), ('subsidies.html', '補助總表'), ('carbon-fee.html', '碳費說明與試算'), ('news.html', '官方公告'),
+NAV = [('index.html', '首頁'), ('subsidies.html', '補助總表'), ('carbon-fee.html', '碳費說明與試算'), ('news.html', '官方公告'), ('press.html', '新聞區'),
        ('guide.html', '申請攻略與FAQ'), ('about.html', '關於本站與資料來源')]
 GA_SNIPPET = ('<!-- Google tag (gtag.js) -->\n'
               f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>\n'
@@ -206,6 +208,10 @@ def news_li(x):
     return (f'<li><span class="d">{E(x.get("date", "") or "—")}</span><span><a href="{U(x["url"])}" target="_blank" rel="noopener">{E(x["title"])}</a>'
             f'<div class="s">{E(x["source"])}｜{"、".join(E(t) for t in x.get("tags", []))}</div></span></li>')
 
+def press_li(x):
+    return (f'<li><span class="d">{E(x["date"])}</span><span><a href="{U(x["url"])}" target="_blank" rel="noopener nofollow">{E(x["title"])}</a>'
+            f'<div class="s">{E(x["media"])}</div></span></li>')
+
 def fmt_dt(s):
     if not s: return '尚無'
     try: return datetime.datetime.fromisoformat(s).strftime('%Y-%m-%d %H:%M')
@@ -260,6 +266,12 @@ def build_index():
     <p>輸入年排放量、費率級別與減量額度，估算應繳碳費。公式依《碳費收費辦法》第5條：碳費＝收費排放量×徵收費率；收費排放量＝（年排放量－K值）×排放量調整係數。</p>
     <p><a class="btn primary" href="carbon-fee.html#calc">前往碳費說明與試算 →</a></p>
   </div>
+</section>
+
+<section class="blk">
+  <h2>最新新聞</h2>
+  <div class="card"><ul class="news">{"".join(press_li(x) for x in PRESS["items"][:6]) or "<li>目前沒有資料</li>"}</ul>
+  <p class="src">媒體新聞標題與連結，著作權屬原媒體；更新時間：{fmt_dt(PRESS.get("updated_at", ""))}｜<a href="press.html">更多新聞</a></p></div>
 </section>
 
 <section class="blk">
@@ -498,7 +510,7 @@ def build_news():
     body = f'''
 <section class="blk">
   {warn}
-  <p>以下公告由程式依<b>規則</b>（解析官方網站列表頁＋關鍵字比對）自動收集，未使用 AI 改寫；標題與連結皆為原文。最後成功更新：<b>{fmt_dt(NEWS.get("updated_at", ""))}</b>。</p>
+  <p>本頁只收<b>官方網站</b>的公告；媒體報導請見<a href="press.html">新聞區</a>。以下公告由程式依<b>規則</b>（解析官方網站列表頁＋關鍵字比對）自動收集，未使用 AI 改寫；標題與連結皆為原文。最後成功更新：<b>{fmt_dt(NEWS.get("updated_at", ""))}</b>。</p>
   <div class="card"><ul class="news">{"".join(news_li(x) for x in NEWS["items"]) or "<li>目前沒有資料</li>"}</ul></div>
 </section>
 <section class="blk">
@@ -507,9 +519,54 @@ def build_news():
   <p class="src">關鍵字：碳費、溫室氣體、氣候變遷、淨零、減碳／減量、盤查、碳足跡、費率、調適、補助／徵件等；排除徵才、招標、抽獎等行政訊息。官網未提供 RSS，故採解析列表頁；官網改版時可能暫時抓不到，屆時保留上次資料。</p>
 </section>
 '''
-    desc = '環境部與氣候變遷署的碳費、溫室氣體管理基金、補助公告與新聞，由規則自動收集，每則附原文連結。'
-    return page('news.html', '官方公告與新聞', desc, body, heading='官方公告與新聞',
-                lead='環境部、氣候變遷署公告的碳費、基金與補助相關訊息。')
+    desc = '環境部與氣候變遷署官網公告的碳費、溫室氣體管理基金與補助訊息，由規則自動收集，每則附原文連結。'
+    return page('news.html', '官方公告', desc, body, heading='官方公告',
+                lead='環境部、氣候變遷署官網公告的碳費、基金與補助相關訊息（媒體報導請見新聞區）。')
+
+# ───────────── 新聞區 ─────────────
+def build_press():
+    items = PRESS['items']
+    ps = PRESS.get('per_source', {})
+    topics = [g for g in ['碳費', '溫室氣體管理基金', '自主減量', '減碳／淨零補助', '碳盤查'] if any(g in x['topics'] for x in items)]
+    months = sorted({x['date'][:7] for x in items}, reverse=True)
+    medias = sorted({x['media'] for x in items})
+    lis = ''.join(
+        f'<li data-topics="{E(" ".join(x["topics"]))}" data-month="{E(x["date"][:7])}" data-media="{E(x["media"])}" data-text="{E((x["title"] + " " + x["media"] + " " + " ".join(x["keywords"])).lower())}">'
+        f'<span class="d">{E(x["date"])}</span><span><a href="{U(x["url"])}" target="_blank" rel="noopener nofollow">{E(x["title"])}</a>'
+        f'<div class="s">{E(x["media"])}｜命中：{E("、".join(x["keywords"]))}</div></span></li>' for x in items)
+    ok = [v for v in ps.values() if v['ok']]
+    warn = ''
+    if ps and len(ok) < len(ps):
+        warn = f'<div class="callout warn"><b class="t">提醒：</b>{len(ps) - len(ok)} 個來源最近一次抓取失敗，已跳過並保留上次資料；詳見頁底來源狀態。</div>'
+    stat = ''.join(f'<tr><td>{E(v["name"])}</td><td>{"正常" if v["ok"] else "<b>失敗</b>"}</td><td>{v.get("kept", 0)}</td><td>{fmt_dt(v.get("last_ok_at", ""))}</td>'
+                   f'<td>{E(v["error"]) if v.get("error") else ""}</td></tr>' for v in ps.values())
+    body = f'''
+<section class="blk">
+  {warn}
+  <p>彙整<b>媒體報導</b>中與碳費、溫室氣體管理基金、自主減量、減碳／淨零補助相關的新聞標題與連結。官方網站發布的公告請見<a href="news.html">官方公告</a>。</p>
+  <p class="src">以規則（各媒體 RSS、Google News RSS 關鍵字搜尋、環境部新聞專區＋標題關鍵字白名單）自動收集，<b>未使用 AI</b>；只顯示標題、來源媒體、日期與連結，點擊後開啟原媒體頁面。保留近 {PRESS.get("keep_days", 90)} 天、最多 150 則。最後成功更新：<b>{fmt_dt(PRESS.get("updated_at", ""))}</b>。</p>
+  <div class="filters pf">
+    <div class="fq"><label for="pq">關鍵字搜尋</label><input id="pq" type="search" placeholder="標題、媒體…" autocomplete="off"></div>
+    <div><label for="p-topic">主題</label><select id="p-topic"><option value="">全部</option>{"".join(f"<option>{E(t)}</option>" for t in topics)}</select></div>
+    <div><label for="p-month">月份</label><select id="p-month"><option value="">全部</option>{"".join(f"<option>{m}</option>" for m in months)}</select></div>
+    <div><label for="p-media">媒體</label><select id="p-media"><option value="">全部</option>{"".join(f"<option>{E(m)}</option>" for m in medias)}</select></div>
+    <div class="rb"><button type="button" class="btn" id="p-reset">清除</button></div>
+  </div>
+  <p class="count" id="p-count" aria-live="polite"></p>
+  <div class="card"><ul class="news" id="p-list">{lis or "<li>目前沒有資料</li>"}</ul></div>
+  <p class="empty" id="p-empty" hidden>沒有符合條件的新聞，請調整篩選條件。</p>
+  <div class="callout"><b class="t">著作權與立場：</b>新聞標題與連結來自各媒體，著作權屬原媒體；本站僅提供連結，不代表本站立場。</div>
+</section>
+<section class="blk">
+  <h2>來源與抓取狀態</h2>
+  <div class="tbl-wrap"><table class="plain"><thead><tr><th>來源</th><th>狀態</th><th>收錄數</th><th>最後成功</th><th>錯誤</th></tr></thead><tbody>{stat}</tbody></table></div>
+  <p class="src">過濾規則：標題需含關鍵字白名單（碳費、溫室氣體管理基金、自主減量、減碳補助、淨零補助、碳盤查、碳定價、氣候署等，或「淨零／減碳／溫室氣體」與「補助／貸款／獎勵」同時出現），並排除運動、娛樂、選舉、職訓課程、個股訊息等無關主題；依網址與標題相似度去重。來源失敗時跳過並保留上次資料。</p>
+</section>
+'''
+    desc = '碳費、溫室氣體管理基金、自主減量與減碳補助的媒體新聞標題與連結，由規則自動收集，著作權屬原媒體。'
+    return page('press.html', '新聞區', desc, body, heading='新聞區',
+                lead='碳費、基金與減碳補助的媒體報導連結（標題＋來源＋日期），點擊開啟原媒體頁面。',
+                extra_body=f'<script src="assets/press.js?v={VER}"></script>\n')
 
 # ───────────── 申請攻略與 FAQ ─────────────
 LAW_CC = 'https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020098'
@@ -671,7 +728,8 @@ def build_about():
 <section class="blk" id="freq">
   <h2>更新頻率</h2>
   <ul class="list">
-    <li><b>官方公告與新聞</b>：由 <code>scripts/fetch_news.py</code> 以規則（解析官方網頁列表＋關鍵字）抓取；最後成功更新 {fmt_dt(NEWS.get("updated_at", ""))}。抓不到時保留上次資料並在公告頁標示。</li>
+    <li><b>新聞區</b>：由 <code>scripts/fetch_press.py</code> 以規則（各媒體 RSS、Google News RSS 關鍵字搜尋、環境部新聞專區＋標題關鍵字白名單）收集標題與連結，不抓全文；最後成功更新 {fmt_dt(PRESS.get("updated_at", ""))}。來源失敗時跳過並保留上次資料。</li>
+    <li><b>官方公告</b>：由 <code>scripts/fetch_news.py</code> 以規則（解析官方網頁列表＋關鍵字）抓取；最後成功更新 {fmt_dt(NEWS.get("updated_at", ""))}。抓不到時保留上次資料並在公告頁標示。</li>
     <li><b>補助總表</b>：由 <code>scripts/build_data.py</code> 合併「氣候署官網逐筆核對」與「補助王共用資料」產生；補助王共用資料產生時間 {E(SUBS["meta"]["shared_generated_at"][:10])}，每筆標示資料日期。</li>
     <li><b>碳費參數</b>：{CHECKED} 對照官方來源核對；費率檢討中，若官方公告調整，將另行更新。</li>
     <li>狀態欄位會依瀏覽當日自動換算（截止日已過顯示「已截止」）。目前為預覽版，尚未設定自動排程。</li>
@@ -702,7 +760,7 @@ def build_404():
     s = page('404.html', '找不到頁面', '找不到頁面。', body, heading='找不到頁面')
     # 404 可能從任意路徑載入：資源與連結改絕對路徑
     s = s.replace('href="assets/style.css', 'href="/assets/style.css')
-    s = re.sub(r'href="(index|subsidies|carbon-fee|news|guide|about)\.html"', r'href="/\1.html"', s)
+    s = re.sub(r'href="(index|subsidies|carbon-fee|news|press|guide|about)\.html"', r'href="/\1.html"', s)
     return s
 
 # ───────────── 輸出 ─────────────
@@ -727,13 +785,13 @@ def write(name, s):
 def main():
     # 先把全部頁面在記憶體中產生完（任一頁出錯就不動任何舊檔），再逐檔原子寫入
     built = {name: fn() for name, fn in [('index.html', build_index), ('subsidies.html', build_subsidies), ('carbon-fee.html', build_fee),
-                                         ('news.html', build_news), ('guide.html', build_guide), ('about.html', build_about), ('404.html', build_404)]}
+                                         ('news.html', build_news), ('press.html', build_press), ('guide.html', build_guide), ('about.html', build_about), ('404.html', build_404)]}
     for name, html_s in built.items():
         write(name, html_s)
     write('CNAME', HOST + '\n')
     if os.path.abspath(OUT) != os.path.abspath(ROOT):
         shutil.copytree(os.path.join(ROOT, 'assets'), os.path.join(OUT, 'assets'), dirs_exist_ok=True)
-    pages = ['index.html', 'subsidies.html', 'carbon-fee.html', 'news.html', 'guide.html', 'about.html']
+    pages = ['index.html', 'subsidies.html', 'carbon-fee.html', 'news.html', 'press.html', 'guide.html', 'about.html']
     if PREVIEW:
         write('robots.txt', 'User-agent: *\nDisallow: /\n')
         for f in ('sitemap.xml', 'llms.txt'):
@@ -746,7 +804,7 @@ def main():
         write('llms.txt', f'# {SITE}\n\n> 整理溫室氣體管理基金（碳費收入）支用的補助與計畫、碳費說明與簡易試算、官方公告與申請攻略。由仁禾管理顧問整理，非政府機關，內容以環境部公告為準。\n\n'
               + ''.join(f'- {t}: {BASE + (h if h != "index.html" else "")}\n' for h, t in NAV)
               + f'\n聯絡：{EMAIL}\n資料核對日：{CHECKED}\n')
-    print(f"建置完成（PREVIEW={PREVIEW}，輸出到 {OUT}）：{len(pages)+1} 頁；補助 {len(ITEMS)} 筆；公告 {len(NEWS['items'])} 則")
+    print(f"建置完成（PREVIEW={PREVIEW}，輸出到 {OUT}）：{len(pages)+1} 頁；補助 {len(ITEMS)} 筆；公告 {len(NEWS['items'])} 則；新聞 {len(PRESS['items'])} 則")
 
 if __name__ == '__main__':
     main()

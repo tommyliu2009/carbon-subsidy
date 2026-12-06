@@ -170,3 +170,4 @@ footer .disc{color:#d9c9a8;font-size:.84rem;margin-top:10px}
   .brand{font-size:17px}
 }
 @media print{.hero .nav,.headad,.mad,.filters,.tabs{display:none}}
+.news li[hidden]{display:none !important}

@@ -1,17 +1,96 @@
 {
   "checked_on": "2026-12-06",
   "sources": [
-    {"name": "全國法規資料庫：氣候變遷因應法", "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020098", "org": "法務部", "used_for": "碳費、溫室氣體管理基金來源與用途（第28、29、32、33條）；頁面載修正日期民國112年2月15日", "checked": "2026-12-06"},
-    {"name": "環境部主管法規：碳費收費辦法", "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007914", "org": "環境部", "used_for": "徵收對象、K值、計算公式、減量額度扣除上限、繳費期限", "checked": "2026-12-06"},
-    {"name": "環境部主管法規：自主減量計畫管理辦法", "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007915", "org": "環境部", "used_for": "自主減量計畫申請文件、審查、優惠費率適用時點、查核與改回一般費率", "checked": "2026-12-06"},
-    {"name": "全國法規資料庫：溫室氣體減量技術及氣候變遷調適補助辦法", "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020144", "org": "環境部", "used_for": "補助對象、項目、補助比率上限、經費來源為溫室氣體管理基金（第14條）", "checked": "2026-12-06"},
-    {"name": "環境部主管法規：溫室氣體管理基金專案貸款信用保證及利息補貼實施要點", "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007974", "org": "環境部", "used_for": "專案貸款與利息補貼的資金來源", "checked": "2026-12-06"},
-    {"name": "氣候變遷署：碳費專區", "url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html", "org": "環境部氣候變遷署", "used_for": "碳費制度時程、收費對象、指定削減率、輔導資源", "checked": "2026-12-06"},
-    {"name": "氣候變遷署：溫室氣體管理基金支用專區", "url": "https://www.cca.gov.tw/information-service/govinfo/budgets-and-expenses/ghg-fund/26116.html", "org": "環境部氣候變遷署", "used_for": "基金支用的補助、專案貸款、公正轉型分區", "checked": "2026-12-06"},
-    {"name": "氣候變遷署：補助公告專區", "url": "https://www.cca.gov.tw/information-service/subsidy/2359.html", "org": "環境部氣候變遷署", "used_for": "公開徵求計畫與補助公告（新聞腳本同時抓取）", "checked": "2026-12-06"},
-    {"name": "環境部新聞專區：環境部公告「碳費徵收費率」", "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/2756", "org": "環境部", "used_for": "一般費率300元、優惠費率A 50元、優惠費率B 100元（113-10-21公告、114-01-01生效）", "checked": "2026-12-06"},
-    {"name": "環境部新聞專區：環境部召開碳費費率審議會（115-11-02）", "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412", "org": "環境部", "used_for": "費率檢討進度、首年461廠應繳費、402廠自主減量計畫審查通過", "checked": "2026-12-06"},
-    {"name": "環境部新聞專區：環境部列管事業114年度溫室氣體排放量結果出爐（115-12-01）", "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622", "org": "環境部", "used_for": "擴大盤查事業不收碳費之說明", "checked": "2026-12-06"},
-    {"name": "補助王共用資料 subsidies_latest.json", "url": "https://www.subsidyking.tw/", "org": "仁禾管理顧問（本站同系列網站）", "used_for": "補助總表中非官方當日逐筆核對的項目（各筆標示其最後核實日）", "checked": "2026-12-06"}
+    {
+      "name": "全國法規資料庫：氣候變遷因應法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020098",
+      "org": "法務部",
+      "used_for": "碳費、溫室氣體管理基金來源與用途（第28、29、32、33條）；頁面載修正日期民國112年2月15日",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "環境部主管法規：碳費收費辦法",
+      "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007914",
+      "org": "環境部",
+      "used_for": "徵收對象、K值、計算公式、減量額度扣除上限、繳費期限",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "環境部主管法規：自主減量計畫管理辦法",
+      "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007915",
+      "org": "環境部",
+      "used_for": "自主減量計畫申請文件、審查、優惠費率適用時點、查核與改回一般費率",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "全國法規資料庫：溫室氣體減量技術及氣候變遷調適補助辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020144",
+      "org": "環境部",
+      "used_for": "補助對象、項目、補助比率上限、經費來源為溫室氣體管理基金（第14條）",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "環境部主管法規：溫室氣體管理基金專案貸款信用保證及利息補貼實施要點",
+      "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007974",
+      "org": "環境部",
+      "used_for": "專案貸款與利息補貼的資金來源",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "氣候變遷署：碳費專區",
+      "url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html",
+      "org": "環境部氣候變遷署",
+      "used_for": "碳費制度時程、收費對象、指定削減率、輔導資源",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "氣候變遷署：溫室氣體管理基金支用專區",
+      "url": "https://www.cca.gov.tw/information-service/govinfo/budgets-and-expenses/ghg-fund/26116.html",
+      "org": "環境部氣候變遷署",
+      "used_for": "基金支用的補助、專案貸款、公正轉型分區",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "氣候變遷署：補助公告專區",
+      "url": "https://www.cca.gov.tw/information-service/subsidy/2359.html",
+      "org": "環境部氣候變遷署",
+      "used_for": "公開徵求計畫與補助公告（新聞腳本同時抓取）",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "環境部新聞專區：環境部公告「碳費徵收費率」",
+      "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/2756",
+      "org": "環境部",
+      "used_for": "一般費率300元、優惠費率A 50元、優惠費率B 100元（113-10-21公告、114-01-01生效）",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "環境部新聞專區：環境部召開碳費費率審議會（115-11-02）",
+      "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412",
+      "org": "環境部",
+      "used_for": "費率檢討進度、首年461廠應繳費、402廠自主減量計畫審查通過",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "環境部新聞專區：環境部列管事業114年度溫室氣體排放量結果出爐（115-12-01）",
+      "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
+      "org": "環境部",
+      "used_for": "擴大盤查事業不收碳費之說明",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "補助王共用資料 subsidies_latest.json",
+      "url": "https://www.subsidyking.tw/",
+      "org": "仁禾管理顧問（本站同系列網站）",
+      "used_for": "補助總表中非官方當日逐筆核對的項目（各筆標示其最後核實日）",
+      "checked": "2026-12-06"
+    },
+    {
+      "name": "各媒體公開 RSS 與 Google News RSS 關鍵字搜尋（新聞區）",
+      "url": "https://news.google.com/",
+      "org": "各媒體（中央社、自由時報、聯合新聞網、經濟日報、公視新聞網等）",
+      "used_for": "新聞區的媒體新聞標題與連結（不收全文，著作權屬原媒體）",
+      "checked": "2026-12-06"
+    }
   ]
 }
