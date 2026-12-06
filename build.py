@@ -15,6 +15,7 @@
     PREVIEW=False: 移除 noindex；robots.txt 允許抓取並指向 sitemap；產生 sitemap.xml 與 llms.txt。
 """
 import json, os, re, sys, html, shutil, datetime
+from urllib.parse import urlsplit
 
 PREVIEW = True          # ← 上線時改成 False
 
@@ -34,6 +35,24 @@ BUILD = datetime.datetime.now().astimezone()
 VER = BUILD.strftime('%Y%m%d%H%M')
 E = html.escape
 
+def U(u):
+    """連結網址：只允許 https/http（或站內相對路徑），並做屬性轉義；其他一律改成 '#' 並警告。"""
+    u = (u or '').strip()
+    try:
+        sp = urlsplit(u)
+        ok = (sp.scheme in ('http', 'https') and bool(sp.netloc)) or (not sp.scheme and not sp.netloc and u != '' and not u.startswith(('/', '\\')))
+    except ValueError:
+        ok = False
+    if not ok:
+        print(f'[警告] 不安全或無效的網址已改為 #：{u[:80]!r}', file=sys.stderr)
+        return '#'
+    return html.escape(u, quote=True)
+
+def safe_json(obj):
+    """嵌入 <script> 的 JSON：轉義 < > & 與 U+2028/2029，避免提早結束 script 或注入。"""
+    return (json.dumps(obj, ensure_ascii=False).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+            .replace('\u2028', '\\u2028').replace('\u2029', '\\u2029'))
+
 def load(p):
     return json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
 
@@ -47,7 +66,7 @@ CHECKED = FEE['checked_on']
 
 # ───────────── 共用片段 ─────────────
 HEADAD = f'<div class="headad"><b>仁禾管理顧問</b><a href="mailto:{EMAIL}">{EMAIL}</a><span>Line 帳號: {LINE_ID}</span></div>'
-MAD = f'<div class="mad"><b>仁禾管理顧問</b><br><a href="mailto:{EMAIL}">{EMAIL}</a>｜Line 帳號: {LINE_ID}</div>'
+MAD = f'<div class="mad"><b>仁禾管理顧問</b><a href="mailto:{EMAIL}">{EMAIL}</a><span>Line 帳號: {LINE_ID}</span></div>'
 AD = f'<div class="ad"><div class="ad-name">仁禾管理顧問</div><div class="ad-contact"><a href="mailto:{EMAIL}">{EMAIL}</a><br>Line 帳號: {LINE_ID}</div></div>'
 CONSULT_URL = 'https://web18.subsidyking.tw/'
 CTA = (f'<div class="cta"><a class="btn primary" href="{CONSULT_URL}" target="_blank" rel="noopener">找顧問協助申請 ↗</a>'
@@ -76,7 +95,7 @@ def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None
              {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "isPartOf": {"@id": BASE + "#website"},
               "dateModified": BUILD.date().isoformat(), "inLanguage": "zh-Hant-TW"}]
     graph += (jsonld_extra or [])
-    ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+    ld = safe_json({"@context": "https://schema.org", "@graph": graph})
     nav = ''.join(f'<a href="{h}"' + (' aria-current="page"' if h == fname else '') + f'>{t}</a>' for h, t in NAV)
     pv = ('<div class="preview-bar">預覽版：網站尚未公開上線（不被搜尋引擎收錄），內容仍在核對中。</div>' if PREVIEW else '')
     h1 = heading or SITE
@@ -108,9 +127,9 @@ def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None
       <a class="brand" href="index.html"><span class="logo" aria-hidden="true">碳</span><span>減碳補助王-溫室氣體管理基金<small>仁禾管理顧問</small></span></a>
       {HEADAD}
     </div>
-    {MAD}
     <nav class="nav" aria-label="主選單">{nav}</nav>
     <h1>{h1}</h1>
+    {MAD}
     {('<p class="sub">' + lead + '</p>') if lead else ''}
   </div>
 </header>
@@ -150,12 +169,17 @@ def deadline_txt(it):
         return it['deadline'] + ((' ／ ' + extra) if extra and extra != it['deadline'] else '')
     return it.get('deadline_text') or '依公告'
 
+def evidence_html(it):
+    ev = it.get('evidence') or []
+    if not ev: return ''
+    return '<div class="sm">佐證連結：' + '｜'.join(f'<a href="{U(x["url"])}" target="_blank" rel="noopener">{E(x["label"])} ↗</a>' for x in ev) + '</div>'
+
 def row(it):
     k = skey(it)
     aud = ' '.join(it['audience'])
     text = ' '.join([it['name'], it['org'], it.get('summary', ''), it.get('audience_text', ''), it.get('kind', ''), aud])
-    src = f'<a href="{E(it["source_url"])}" target="_blank" rel="noopener">原文連結 ↗</a>'
-    if it.get('legal_url'): src += f'<br><a href="{E(it["legal_url"])}" target="_blank" rel="noopener">法規原文 ↗</a>'
+    src = f'<a href="{U(it["source_url"])}" target="_blank" rel="noopener">原文連結 ↗</a>'
+    if it.get('legal_url'): src += f'<br><a href="{U(it["legal_url"])}" target="_blank" rel="noopener">法規原文 ↗</a>'
     pub = f'<div class="sm">公告日：{E(it["published"])}</div>' if it.get('published') else ''
     tags = ''.join(f'<span class="tag">{E(a)}</span>' for a in it['audience'])
     return (f'<tr data-sec="{it["section"]}" data-status="{k}" data-eff="{k}" data-deadline="{E(it.get("deadline") or "")}" '
@@ -166,7 +190,7 @@ def row(it):
             f'<td data-l="對象">{tags}<div class="sm">{E(it.get("audience_text", ""))}</div></td>'
             f'<td data-l="狀態／截止"><span class="badge stbadge {SCLS[k]}">{SLAB[k]}</span><div class="sm">{E(deadline_txt(it))}</div>{pub}</td>'
             f'<td data-l="與溫室氣體管理基金的關係"><span class="badge {FCLS[it["fund"]]}">{FLAB[it["fund"]]}</span>'
-            f'<details class="fn"><summary>依據說明</summary>{E(it.get("fund_note", ""))}</details></td>'
+            f'<details class="fn"><summary>依據說明</summary>{E(it.get("fund_note", ""))}{evidence_html(it)}</details></td>'
             f'<td data-l="資料日期">{E(it.get("data_date", "") or "—")}<div class="sm">{ORIGIN[it["origin"]]}</div></td>'
             f'<td data-l="來源">{src}</td></tr>')
 
@@ -176,10 +200,10 @@ def card(it):
     return (f'<article class="card sc"><div><span class="badge {SCLS[k]}">{SLAB[k]}</span> <span class="badge {FCLS[it["fund"]]}">{FLAB[it["fund"]]}</span></div>'
             f'<h3>{E(it["name"])}</h3><div class="meta">{E(it["org"])}｜{E(deadline_txt(it))}</div>'
             f'<p>{E(sm[:110])}{"…" if len(sm) > 110 else ""}</p>'
-            f'<div class="src">資料日期：{E(it.get("data_date", "") or "—")}｜<a href="{E(it["source_url"])}" target="_blank" rel="noopener">原文連結 ↗</a></div></article>')
+            f'<div class="src">資料日期：{E(it.get("data_date", "") or "—")}｜<a href="{U(it["source_url"])}" target="_blank" rel="noopener">原文連結 ↗</a></div></article>')
 
 def news_li(x):
-    return (f'<li><span class="d">{E(x.get("date", "") or "—")}</span><span><a href="{E(x["url"])}" target="_blank" rel="noopener">{E(x["title"])}</a>'
+    return (f'<li><span class="d">{E(x.get("date", "") or "—")}</span><span><a href="{U(x["url"])}" target="_blank" rel="noopener">{E(x["title"])}</a>'
             f'<div class="s">{E(x["source"])}｜{"、".join(E(t) for t in x.get("tags", []))}</div></span></li>')
 
 def fmt_dt(s):
@@ -191,7 +215,7 @@ MAIN = [i for i in ITEMS if i['section'] == 'main']
 OTHER = [i for i in ITEMS if i['section'] == 'other']
 
 def L(t, u):
-    return f'<a href="{u}" target="_blank" rel="noopener">{t} ↗</a>'
+    return f'<a href="{U(u)}" target="_blank" rel="noopener">{t} ↗</a>'
 
 # ───────────── 首頁 ─────────────
 def build_index():
@@ -282,7 +306,7 @@ def build_subsidies():
     <div class="rb"><button type="button" class="btn" id="reset">清除</button></div>
   </div>
   <p class="count" id="count" aria-live="polite"></p>
-  <div class="tbl-wrap"><table class="sub">
+  <div class="tbl-wrap cards"><table class="sub">
     <thead><tr><th>補助名稱</th><th>主辦單位</th><th>對象</th><th>狀態／截止</th><th>與基金的關係</th><th>資料日期</th><th>來源</th></tr></thead>
     <tbody>{rows_html}</tbody></table></div>
   <p class="empty" id="empty" hidden>沒有符合條件的項目，請調整篩選條件。</p>
@@ -321,8 +345,23 @@ def build_fee():
     <li>具有公告應盤查登錄及查驗溫室氣體排放量的排放源，且<b>全廠（場）直接排放加使用電力間接排放，年排放量合計達 25,000 公噸CO2e 以上</b>的<b>電力、燃氣供應業及製造業</b>（《碳費收費辦法》第3條）。</li>
     <li>環境部 115-11-02 新聞稿指出，首年（繳費年度 115 年）應繳納碳費的工廠共 461 廠，其中 402 廠的自主減量計畫審查通過。</li>
     <li>環境部 115-12-01 新聞稿提到，今年新上路的「擴大盤查事業」（服務業、運輸業、醫療院所、大專校院及中小型製造業）原則為「沒有要收碳費」，僅需盤查登錄。</li>
+    <li><b>首次符合資格者，申報繳納會延後</b>，詳見下方「首次納管」說明。</li>
   </ul>
   <p class="src">來源：{L("碳費收費辦法第3條", law_fee)}、{L("環境部 115-11-02 新聞稿", "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412")}、{L("環境部 115-12-01 新聞稿", "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622")}（核對 {CHECKED}）</p>
+</section>
+
+<section class="blk" id="first">
+  <h2>首次納管：什麼時候開始繳？怎麼申請優惠費率？</h2>
+  <p>如果貴公司<b>今年才首次達到徵收門檻</b>（或才首次被公告納入盤查登錄與查驗），碳費不是當年就開始繳，自主減量計畫的申請期限也和一般事業不同。以下為兩條官方條文的<b>原文</b>（{FEE["first_time"]["checked_on"]} 自環境部主管法規查詢系統核對）：</p>
+  <div class="card">
+    <h3>《碳費收費辦法》第 3-1 條（首次符合者延後申報繳納）</h3>
+    <blockquote class="law">{E(FEE["first_time"]["fee_rule_3_1"])}</blockquote>
+    <p><b>白話：</b>首次符合資格的事業，申報繳納義務<b>延後</b>到「應辦理前一年度排放量盤查、登錄及查驗作業的那一年」的<b>次年</b>起，才依第 4 條每年 5 月底前申報繳納。哪一年度算首次符合、是否屬於「首次」（例如是否曾申報過排放量），須依環境部公告與個案認定，本站不替代判斷。</p>
+    <h3>《自主減量計畫管理辦法》第 11-1 條（首次納管事業的申請期限）</h3>
+    <blockquote class="law">{E(FEE["first_time"]["vol_rule_11_1"])}</blockquote>
+    <p><b>白話：</b>首次納管事業，只要在<b>完成盤查、登錄及查驗作業的當年度 10 月 31 日前</b>提出自主減量計畫，並經環境部核定，就和「6 月 30 日前申請」者一樣，適用<b>當年度</b>起的優惠費率（第 11 條第 1 項第 1 款）。一般事業 7 月 1 日以後申請，則是次一年度起適用。</p>
+  </div>
+  <p class="src">出處：{L("碳費收費辦法第3-1條", FEE["first_time"]["fee_url"])}、{L("自主減量計畫管理辦法第11-1條", FEE["first_time"]["vol_url"])}（官方條文頁；兩辦法頁面均顯示修正日期民國115年9月1日；核對 {FEE["first_time"]["checked_on"]}）。首次納管事業的名單、各事業實際首次繳費年度：<b>待官方公告（未經核實）</b>，本站未查到官方公布的名單。</p>
 </section>
 
 <section class="blk" id="how">
@@ -351,8 +390,8 @@ def build_fee():
     </tbody>
   </table>
   <p class="src">來源：{L("環境部公告「碳費徵收費率」（113-10-21 公告，114-01-01 生效）", FEE["rate_source"]["url"])}（核對 {CHECKED}）</p>
-  <div class="callout warn"><b class="t">費率可能調整（待官方公告）：</b>{E(FEE["review_status"]["text"])}
-    {L("環境部 115-11-02 新聞稿", FEE["review_status"]["url"])}｜{L("費率審議會「審議情形」", FEE["review_status"]["status_url"])}。本站試算使用現行公告費率。</div>
+  <div class="callout warn"><b class="t">費率可能調整（待官方公告，未經核實）：</b>{E(FEE["review_status"]["text"])}
+    {L("115年第2次審議會會議紀錄（PDF）", FEE["review_status"]["minutes_url"])}｜{L("審議情形發布頁（發布日115-11-24）", FEE["review_status"]["status_url"])}｜{L("環境部 115-11-02 新聞稿", FEE["review_status"]["url"])}。本站試算使用現行公告費率。</div>
 </section>
 
 <section class="blk" id="discount">
@@ -381,6 +420,7 @@ def build_fee():
 
 <section class="blk" id="calc">
   <h2>7. 簡易試算</h2>
+  <div class="callout"><b class="t">試算前請先確認：</b>① 是否為徵收對象（電力、燃氣供應業或製造業，且年排放量合計達 25,000 公噸CO2e）；② 行業別（是否屬高碳洩漏風險、適用哪一種優惠費率）；③ 繳費年度（首次納管者申報繳納年度會延後，見<a href="#first">首次納管說明</a>）。</div>
   <div class="callout warn"><b class="t">僅供估算，以環境部公告為準。</b>本工具在你的瀏覽器內計算，不會上傳任何資料；未納入追補繳、增量抵換、電力業扣除、分期等情形。範例數字僅供示範，不代表任何事業的實際資料。</div>
   <form id="c-form" class="calc" novalidate>
     <div>
@@ -413,7 +453,7 @@ def build_fee():
       <div class="note">僅供估算，以環境部公告為準。參數核對日：{CHECKED}。</div>
     </div>
   </form>
-  <script type="application/json" id="fee-cfg">{json.dumps(cfg, ensure_ascii=False)}</script>
+  <script type="application/json" id="fee-cfg">{safe_json(cfg)}</script>
   <p class="src">計算依據：{L("碳費收費辦法第3、5、6、9、10條", law_fee)}；費率：{L("環境部公告", FEE["rate_source"]["url"])}。</p>
 </section>
 
@@ -434,6 +474,7 @@ def build_fee():
   <h2>待官方公告／未經核實的項目</h2>
   <ul class="list">
     <li>費率是否調整、調整後的日期與金額：<b>待官方公告</b>（未經核實）。</li>
+    <li>首次納管事業的名單與各事業實際首次申報繳納年度：<b>待官方公告</b>（未經核實）。</li>
     <li>高碳洩漏風險第二期、第三期排放量調整係數開始適用的時點：<b>待官方公告</b>（未經核實）。</li>
     <li>技術標竿指定削減率（附表二）的計算細節：本站未重述，請見官方公告。</li>
     <li>減量額度的扣除比率換算（辦法第9條）：試算工具請自行填入換算後的可扣除量，以免誤算。</li>
@@ -450,7 +491,7 @@ def build_fee():
 def build_news():
     ps = NEWS.get('per_source', {})
     stat = ''.join(f'<li>{E(v["name"])}：{"正常" if v["ok"] else "<b>抓取失敗，顯示上次資料</b>"}｜最後成功 {fmt_dt(v.get("last_ok_at") or v.get("fetched_at", ""))}'
-                   f'｜{L("來源頁", E(v["url"]))}{("｜" + E(v["error"])) if v.get("error") else ""}</li>' for v in ps.values())
+                   f'｜{L("來源頁", v["url"])}{("｜" + E(v["error"])) if v.get("error") else ""}</li>' for v in ps.values())
     warn = ''
     if ps and not all(v['ok'] for v in ps.values()):
         warn = '<div class="callout warn"><b class="t">提醒：</b>部分來源最近一次抓取失敗，以下保留上次資料，請以官方網站為準。</div>'
@@ -487,6 +528,9 @@ FAQ = [
  ('誰要繳碳費？',
   '具有公告應盤查登錄及查驗之排放源，且全廠（場）直接排放加使用電力間接排放的年排放量合計達2.5萬公噸CO2e以上的電力、燃氣供應業及製造業。環境部說明，今年新上路的擴大盤查事業（服務業、運輸業、醫療院所、大專校院及中小型製造業）沒有要收碳費。',
   [('碳費收費辦法第3條', LAW_FEE), ('環境部115-12-01新聞稿', 'https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622')]),
+ ('第一次被納入碳費徵收對象，什麼時候開始繳？優惠費率怎麼申請？',
+  '依《碳費收費辦法》第3-1條，事業首次符合徵收對象條件者，碳費申報繳納義務自其應辦理前一年度排放量盤查、登錄及查驗作業年度的次年起，依第4條辦理。依《自主減量計畫管理辦法》第11-1條，首次納管事業於完成盤查、登錄及查驗作業的當年度10月31日前提出自主減量計畫並經核定者，適用申請當年度起的優惠費率。個案是否屬「首次」，請以環境部公告與認定為準。',
+  [('碳費收費辦法第3-1條', LAW_FEE), ('自主減量計畫管理辦法第11-1條', LAW_VOL)]),
  ('碳費怎麼算？',
   '碳費＝收費排放量×徵收費率；收費排放量＝（年排放量－K值）×排放量調整係數。K值為2.5萬公噸CO2e，高碳洩漏風險事業為零；非高碳洩漏者係數為1，取得核定並經認定屬高碳洩漏風險者第一期0.2、第二期0.4、第三期0.6。本站碳費說明頁提供簡易試算（僅供估算，以環境部公告為準）。',
   [('碳費收費辦法第5、6條', LAW_FEE)]),
@@ -521,7 +565,7 @@ def build_guide():
         out = []
         for t, u in s:
             ext = '' if u.startswith('about') else ' target="_blank" rel="noopener"'
-            out.append(f'<a href="{u}"{ext}>{E(t)}</a>')
+            out.append(f'<a href="{U(u)}"{ext}>{E(t)}</a>')
         return '、'.join(out)
     faq_html = ''.join(f'<details class="q"><summary>{E(q)}</summary><div class="a"><p>{E(a)}</p><p class="src">出處：{srcs(s)}（核對 {CHECKED}）</p></div></details>' for q, a, s in FAQ)
     ld = [{"@type": "FAQPage", "@id": BASE + "guide.html#faq", "mainEntity": [
@@ -612,7 +656,7 @@ def build_guide():
 
 # ───────────── 關於本站 ─────────────
 def build_about():
-    srcs = ''.join(f'<tr><td><a href="{E(s["url"])}" target="_blank" rel="noopener">{E(s["name"])}</a></td><td>{E(s["org"])}</td><td>{E(s["used_for"])}</td><td>{E(s["checked"])}</td></tr>' for s in SRC['sources'])
+    srcs = ''.join(f'<tr><td><a href="{U(s["url"])}" target="_blank" rel="noopener">{E(s["name"])}</a></td><td>{E(s["org"])}</td><td>{E(s["used_for"])}</td><td>{E(s["checked"])}</td></tr>' for s in SRC['sources'])
     ex = ''.join(f'<li>{E(x["name"])}（{E(x["org"])}）：{E(x["reason"])}</li>' for x in EXCL['excluded'])
     body = f'''
 <section class="blk">
@@ -663,14 +707,29 @@ def build_404():
 
 # ───────────── 輸出 ─────────────
 def write(name, s):
+    """先寫 .tmp、驗證完整，再 os.replace；失敗時舊檔保持不動。"""
     path = os.path.join(OUT, name)
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    open(path, 'w', encoding='utf-8').write(s)
+    tmp = path + '.tmp'
+    try:
+        with open(tmp, 'w', encoding='utf-8') as fh:
+            fh.write(s); fh.flush(); os.fsync(fh.fileno())
+        with open(tmp, encoding='utf-8') as fh: back = fh.read()
+        if back != s or not back.strip():
+            raise IOError(f'{name} 寫入驗證失敗')
+        if name.endswith('.html') and not back.rstrip().endswith('</html>'):
+            raise IOError(f'{name} 不完整（缺 </html>）')
+        os.replace(tmp, path)
+    except Exception:
+        if os.path.exists(tmp): os.remove(tmp)
+        raise
 
 def main():
-    for name, fn in [('index.html', build_index), ('subsidies.html', build_subsidies), ('carbon-fee.html', build_fee),
-                     ('news.html', build_news), ('guide.html', build_guide), ('about.html', build_about), ('404.html', build_404)]:
-        write(name, fn())
+    # 先把全部頁面在記憶體中產生完（任一頁出錯就不動任何舊檔），再逐檔原子寫入
+    built = {name: fn() for name, fn in [('index.html', build_index), ('subsidies.html', build_subsidies), ('carbon-fee.html', build_fee),
+                                         ('news.html', build_news), ('guide.html', build_guide), ('about.html', build_about), ('404.html', build_404)]}
+    for name, html_s in built.items():
+        write(name, html_s)
     write('CNAME', HOST + '\n')
     if os.path.abspath(OUT) != os.path.abspath(ROOT):
         shutil.copytree(os.path.join(ROOT, 'assets'), os.path.join(OUT, 'assets'), dirs_exist_ok=True)

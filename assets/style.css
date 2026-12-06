@@ -41,7 +41,7 @@ h3{font-size:18px;margin:18px 0 6px;color:var(--ink)}
 p{margin:.5em 0}
 .lead{font-size:1.05rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
 .stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 14px;font-size:.92rem}
 .stat b{color:var(--amber-d);font-size:1.3rem;margin-right:4px}
@@ -121,6 +121,7 @@ tr[hidden],table.sub tr[hidden]{display:none !important}
 table.plain{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff}
 table.plain th,table.plain td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 table.plain th{background:var(--amber-l);color:var(--amber-dd)}
+blockquote.law{margin:8px 0;padding:10px 14px;background:var(--amber-xl);border-left:5px solid var(--amber);border-radius:6px;font-size:.95rem}
 ol.steps,ul.list{padding-left:1.3em}
 ol.steps li,ul.list li{margin:.35em 0}
 
@@ -145,6 +146,7 @@ footer .disc{color:#d9c9a8;font-size:.84rem;margin-top:10px}
 @media (max-width:860px){
   .headad{display:none}
   .mad{display:block;margin:12px 0 0;padding:8px 10px;border:2px solid var(--amber);border-radius:10px;background:#fff7e6;text-align:center;line-height:1.5;font-size:.9rem}
+  .mad b,.mad a,.mad span{display:block}
   .mad b{color:var(--amber-d)}
   .mad a{color:var(--amber-d);word-break:break-all}
   .hero h1{font-size:24px}
@@ -156,9 +158,10 @@ footer .disc{color:#d9c9a8;font-size:.84rem;margin-top:10px}
   .filters{grid-template-columns:1fr 1fr}
   .filters .fq,.filters .rb{grid-column:1/-1}
   /* 手機：表格改卡片 */
-  .tbl-wrap{border:0;background:transparent;overflow:visible}
+  .tbl-wrap.cards{border:0;background:transparent;overflow:visible}
   table.sub,table.sub tbody,table.sub tr,table.sub td{display:block;min-width:0;width:100%}
-  table.sub thead{display:none}
+  /* 視覺隱藏表頭但保留給輔助科技（不用 display:none） */
+  table.sub thead{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
   table.sub tr{background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:6px 12px}
   table.sub tr:nth-child(even) td{background:transparent}
   table.sub td{border:0;padding:6px 0}

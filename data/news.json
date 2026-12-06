@@ -1,46 +1,46 @@
 {
- "updated_at": "2026-12-06T23:28:27+08:00",
- "last_run_at": "2026-12-06T23:28:27+08:00",
+ "updated_at": "2026-12-06T23:42:38+08:00",
+ "last_run_at": "2026-12-06T23:42:38+08:00",
  "per_source": {
   "cca-press": {
    "name": "氣候變遷署－新聞發布",
    "url": "https://www.cca.gov.tw/news-and-releases/press-releases/1544.html",
    "ok": true,
-   "fetched_at": "2026-12-06T23:28:27+08:00",
+   "fetched_at": "2026-12-06T23:42:38+08:00",
    "parsed": 15,
-   "kept": 10,
+   "kept": 9,
    "error": "",
-   "last_ok_at": "2026-12-06T23:28:27+08:00"
+   "last_ok_at": "2026-12-06T23:42:38+08:00"
   },
   "cca-news": {
    "name": "氣候變遷署－其他消息",
    "url": "https://www.cca.gov.tw/news-and-releases/news/1548.html",
    "ok": true,
-   "fetched_at": "2026-12-06T23:28:27+08:00",
+   "fetched_at": "2026-12-06T23:42:38+08:00",
    "parsed": 5,
    "kept": 3,
    "error": "",
-   "last_ok_at": "2026-12-06T23:28:27+08:00"
+   "last_ok_at": "2026-12-06T23:42:38+08:00"
   },
   "cca-subsidy": {
    "name": "氣候變遷署－補助公告專區",
    "url": "https://www.cca.gov.tw/information-service/subsidy/2359.html",
    "ok": true,
-   "fetched_at": "2026-12-06T23:28:27+08:00",
+   "fetched_at": "2026-12-06T23:42:38+08:00",
    "parsed": 10,
    "kept": 10,
    "error": "",
-   "last_ok_at": "2026-12-06T23:28:27+08:00"
+   "last_ok_at": "2026-12-06T23:42:38+08:00"
   },
   "moenv-home": {
    "name": "環境部－首頁新聞",
    "url": "https://www.moenv.gov.tw/",
    "ok": true,
-   "fetched_at": "2026-12-06T23:28:27+08:00",
+   "fetched_at": "2026-12-06T23:42:38+08:00",
    "parsed": 15,
    "kept": 1,
    "error": "",
-   "last_ok_at": "2026-12-06T23:28:27+08:00"
+   "last_ok_at": "2026-12-06T23:42:38+08:00"
   }
  },
  "items": [
@@ -155,10 +155,10 @@
    "fetched": "2026-12-06"
   },
   {
-   "title": "呼應COP31「以人為本」行動 環境部辦公正轉型論壇 串聯智庫、原鄉與青年實踐開放治理",
-   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14526",
-   "date": "2026-11-18",
-   "source": "氣候變遷署－新聞發布",
+   "title": "【COP31氣候脈動．臺灣同行】金融與貿易日｜減碳承諾要兌現，資金必須先到位！",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14512",
+   "date": "2026-11-14",
+   "source": "環境部－首頁新聞",
    "tags": [
     "氣候／減碳"
    ],
@@ -272,16 +272,6 @@
    "source": "氣候變遷署－補助公告專區",
    "tags": [
     "補助／徵件"
-   ],
-   "fetched": "2026-12-06"
-  },
-  {
-   "title": "【COP31氣候脈動．臺灣同行】金融與貿易日｜減碳承諾要兌現，資金必須先到位！",
-   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14512",
-   "date": "1937-11-14",
-   "source": "環境部－首頁新聞",
-   "tags": [
-    "氣候／減碳"
    ],
    "fetched": "2026-12-06"
   }

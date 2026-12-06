@@ -18,8 +18,21 @@
     {"label": "氣候署碳費專區", "url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html"}
   ],
   "review_status": {
-    "text": "環境部於115-11-02召開第2屆碳費費率審議會，就「暫不調整費率」「僅調整一般費率」「一般費率與優惠費率同步調整」三方案交換意見，尚無共識，要求補充資料後續審。官網「審議情形」另列115-11-24第2次會議，截至核對日本站未查到已公告之結論；費率是否調整：待官方公告。",
+    "text": "環境部「115年第2次碳費費率審議會」於115-11-02召開（氣候署官網「審議情形」頁的發布日為115-11-24，與115-11-02為同一場會議，並非另一次會議）。會議紀錄決議：就「暫不調整費率」「僅調整一般費率」「一般費率與優惠費率同步調整」三方案，請氣候署補充對總體經濟、個別產業及民生物價等面向的衝擊評估，於下次會議提出，作為後續審議之參考；另請彙整高碳洩漏風險排放量調整係數值的調整規劃，及自主減量計畫查核與執行成果，於下次會議說明。費率是否調整、調整後金額與日期：待官方公告（未經核實）。",
+    "verified": false,
+    "meeting_date": "2026-11-02",
+    "published_date": "2026-11-24",
     "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412",
-    "status_url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/carbon-fee-rate-committee/review-status/2309.html"
+    "status_url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/carbon-fee-rate-committee/review-status/36030.html",
+    "minutes_url": "https://service.cca.gov.tw/File/Get/cca/zh-tw/ASV4CixIxSVeWX6",
+    "checked_on": "2026-12-06"
+  },
+  "first_time": {
+    "_說明": "首次納管規定，條文原文於 checked_on 自環境部主管法規查詢系統核對（兩辦法頁面均顯示修正日期民國115年9月1日）。",
+    "checked_on": "2026-12-06",
+    "fee_rule_3_1": "事業首次符合前條規定者，其碳費申報繳納義務，自其應辦理前一年度溫室氣體排放量盤查、登錄及查驗作業年度之次年起，依第四條第一項規定辦理。前項所稱事業首次符合前條規定者，指首次符合中央主管機關公告應辦理溫室氣體排放量盤查、登錄及查驗之排放源條件，且未曾就同一事業或同一排放源依溫室氣體排放量盤查登錄及查驗管理辦法申報溫室氣體排放量，亦未曾依本辦法申報繳納碳費者。",
+    "vol_rule_11_1": "首次納管之事業，於依規定完成溫室氣體排放量盤查、登錄及查驗作業之當年度十月三十一日前提出自主減量計畫，並經中央主管機關核定者，適用前條第一項第一款規定。前項所稱首次納管之事業，指碳費收費辦法第三條之一第二項所定事業。",
+    "fee_url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007914",
+    "vol_url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007915"
   }
 }

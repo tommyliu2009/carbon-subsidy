@@ -3,7 +3,7 @@
   "built_from": "subsidies_latest.json",
   "shared_generated_at": "2026-12-06T04:04:14+08:00",
   "curated_verified_on": "2026-12-06",
-  "built_at": "2026-12-06T23:27:53+08:00",
+  "built_at": "2026-12-06T23:45:23+08:00",
   "count_main": 9,
   "count_other": 13
  },
@@ -27,8 +27,18 @@
    "data_date": "2026-12-06",
    "section": "main",
    "fund": "confirmed",
-   "fund_note": "公告載明依《溫室氣體減量技術及氣候變遷調適補助辦法》辦理；該辦法第14條規定補助經費來源為溫室氣體管理基金；氣候署「溫室氣體管理基金支用專區」補助頁亦列為開放申請中計畫。",
+   "fund_note": "公告載明依《溫室氣體減量技術及氣候變遷調適補助辦法》辦理；該辦法第14條規定補助經費來源為溫室氣體管理基金（預算不足時得不予補助）。依據請見下方「佐證連結」的116年度公告與辦法第14條。（氣候署「溫室氣體管理基金支用專區」補助頁目前連出的是115年度另一案公告，並非本116年度公告，故不以該頁為本筆佐證。）",
    "kind": "公開徵求",
+   "evidence": [
+    {
+     "label": "116年度公開徵求公告（氣候署）",
+     "url": "https://www.cca.gov.tw/information-service/subsidy/36052.html"
+    },
+    {
+     "label": "補助辦法第14條（全國法規資料庫）",
+     "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020144"
+    }
+   ],
    "origin": "curated",
    "level": "中央"
   },
@@ -200,6 +210,12 @@
    "fund": "unverified",
    "fund_note": "公告未載明經費來源，是否由溫室氣體管理基金支應：未經核實。",
    "kind": "公開徵求",
+   "evidence": [
+    {
+     "label": "20個試辦社區徵選結果公告（115-11-03）",
+     "url": "https://www.cca.gov.tw/news-and-releases/news/35800.html"
+    }
+   ],
    "origin": "curated",
    "level": "中央"
   },

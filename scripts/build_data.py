@@ -94,6 +94,22 @@ def hash_str(s):  # 穩定的簡單雜湊（避免 PYTHONHASHSEED 造成每次 i
     for ch in s: h = (h * 131 + ord(ch)) % 1000003
     return h
 
+def atomic_write_pair(jobs):
+    """先把所有檔案寫成 .tmp 並讀回驗證，全部通過才逐一 os.replace；任何一步失敗都不動舊檔。"""
+    tmps = []
+    try:
+        for path, data, check in jobs:
+            tmp = path + '.tmp'; tmps.append(tmp)
+            with open(tmp, 'w', encoding='utf-8') as fh:
+                json.dump(data, fh, ensure_ascii=False, indent=1); fh.flush(); os.fsync(fh.fileno())
+            with open(tmp, encoding='utf-8') as fh: back = json.load(fh)
+            if not check(back): raise ValueError(f'{path} 驗證失敗：內容不完整')
+        for (path, _, _), tmp in zip(jobs, tmps): os.replace(tmp, path)
+    except Exception:
+        for t in tmps:
+            if os.path.exists(t): os.remove(t)
+        raise
+
 def main():
     shared = json.load(open(SHARED, encoding='utf-8'))
     rows = shared['data']['rows']
@@ -134,9 +150,13 @@ def main():
             'built_at': datetime.datetime.now().astimezone().isoformat(timespec='seconds'),
             'count_main': sum(1 for x in uniq if x['section'] == 'main'),
             'count_other': sum(1 for x in uniq if x['section'] == 'other')}
-    json.dump({'meta': meta, 'items': uniq}, open(os.path.join(ROOT, 'data/subsidies.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    json.dump({'meta': meta, 'excluded': [{'name': a, 'org': b, 'reason': c} for a, b, c in excluded]},
-              open(os.path.join(ROOT, 'data/excluded.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if not uniq or meta['count_main'] == 0:
+        sys.exit('[中止] 產出為空或主表為 0 筆，保留舊資料不覆寫。')
+    atomic_write_pair([
+        (os.path.join(ROOT, 'data/subsidies.json'), {'meta': meta, 'items': uniq}, lambda d: len(d.get('items', [])) == len(uniq)),
+        (os.path.join(ROOT, 'data/excluded.json'), {'meta': meta, 'excluded': [{'name': a, 'org': b, 'reason': c} for a, b, c in excluded]},
+         lambda d: len(d.get('excluded', [])) == len(excluded)),
+    ])
     print(f"共用資料關鍵字命中 {len(hits)} 筆；收錄 {len(uniq)} 筆（主表 {meta['count_main']}、其他 {meta['count_other']}）；排除 {len(excluded)} 筆")
 
 if __name__ == '__main__':
