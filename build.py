@@ -18,7 +18,7 @@
 import json, os, re, sys, html, shutil, datetime
 from urllib.parse import urlsplit
 
-PREVIEW = True          # ← 上線時改成 False
+PREVIEW = False         # 2026-12-07 使用者 t610u 同意上線
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get('CARBON_OUT_DIR') or ROOT
@@ -126,7 +126,7 @@ def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None
 {pv}<header class="hero">
   <div class="wrap">
     <div class="topbar">
-      <a class="brand" href="index.html"><span class="logo" aria-hidden="true">碳</span><span>減碳補助王-溫室氣體管理基金<small>仁禾管理顧問</small></span></a>
+      <a class="brand" href="index.html"><span class="logo" aria-hidden="true">碳</span><span>減碳補助王-溫室氣體管理基金</span></a>
       {HEADAD}
     </div>
     <nav class="nav" aria-label="主選單">{nav}</nav>
