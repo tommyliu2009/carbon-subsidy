@@ -1,0 +1,290 @@
+{
+ "updated_at": "2026-12-06T23:28:27+08:00",
+ "last_run_at": "2026-12-06T23:28:27+08:00",
+ "per_source": {
+  "cca-press": {
+   "name": "氣候變遷署－新聞發布",
+   "url": "https://www.cca.gov.tw/news-and-releases/press-releases/1544.html",
+   "ok": true,
+   "fetched_at": "2026-12-06T23:28:27+08:00",
+   "parsed": 15,
+   "kept": 10,
+   "error": "",
+   "last_ok_at": "2026-12-06T23:28:27+08:00"
+  },
+  "cca-news": {
+   "name": "氣候變遷署－其他消息",
+   "url": "https://www.cca.gov.tw/news-and-releases/news/1548.html",
+   "ok": true,
+   "fetched_at": "2026-12-06T23:28:27+08:00",
+   "parsed": 5,
+   "kept": 3,
+   "error": "",
+   "last_ok_at": "2026-12-06T23:28:27+08:00"
+  },
+  "cca-subsidy": {
+   "name": "氣候變遷署－補助公告專區",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/2359.html",
+   "ok": true,
+   "fetched_at": "2026-12-06T23:28:27+08:00",
+   "parsed": 10,
+   "kept": 10,
+   "error": "",
+   "last_ok_at": "2026-12-06T23:28:27+08:00"
+  },
+  "moenv-home": {
+   "name": "環境部－首頁新聞",
+   "url": "https://www.moenv.gov.tw/",
+   "ok": true,
+   "fetched_at": "2026-12-06T23:28:27+08:00",
+   "parsed": 15,
+   "kept": 1,
+   "error": "",
+   "last_ok_at": "2026-12-06T23:28:27+08:00"
+  }
+ },
+ "items": [
+  {
+   "title": "打遊戲也能學抗洪降溫！環境部攜手PaGamO，讓氣候調適知識走進校園",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14624",
+   "date": "2026-12-02",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適」公開徵求計畫",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/36052.html",
+   "date": "2026-12-01",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "補助／徵件"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部列管事業114年度溫室氣體排放量結果出爐",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14622",
+   "date": "2026-12-01",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "盤查／排放量"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部氣候變遷署公告116年度「補（捐）助民間團體或學校推廣氣候變遷減緩與調適公開徵求計畫」",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14619",
+   "date": "2026-12-01",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "補助／徵件"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "40℃高溫即時調適行動四部曲完成 環境部攜中央地方檢討成果",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14602",
+   "date": "2026-11-27",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "SBTi亞洲區主管訪台交流 攜手台灣打造AI供應鏈減碳標準、接軌NDC目標",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14573",
+   "date": "2026-11-24",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部與BSI深化交流 推動臺灣產業接軌國際減碳標準",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14572",
+   "date": "2026-11-24",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "116年度「補助溫室氣體減量管理及氣候變遷調適研究發展計畫」",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/36018.html",
+   "date": "2026-11-23",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "補助／徵件"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "COP31 未達共識 臺灣不等待、加速落實 攜手國際推動碳市場、循環經濟與 AI 減碳韌性",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14541",
+   "date": "2026-11-22",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "掌握《巴黎協定》第六條國際新局！環境部舉辦 COP31 國際論壇，完善國外碳權認可機制促進實質氣候合作",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14536",
+   "date": "2026-11-20",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部舉辦 COP31 青年論壇 串聯國小雨水花園、高中淨零對話到大專海外圓夢 許下 2050 世代約定",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14529",
+   "date": "2026-11-19",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "呼應COP31「以人為本」行動 環境部辦公正轉型論壇 串聯智庫、原鄉與青年實踐開放治理",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14526",
+   "date": "2026-11-18",
+   "source": "氣候變遷署－新聞發布",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部補助淨零公正轉型經費處理注意事項(115.11.5)",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/35870.html",
+   "date": "2026-11-05",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "補助／徵件"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部「淨零行動：社區驅動與技術協力創新試辦計畫」20個試辦社區徵選結果",
+   "url": "https://www.cca.gov.tw/news-and-releases/news/35800.html",
+   "date": "2026-11-03",
+   "source": "氣候變遷署－其他消息",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部115年度「淨零行動：社區驅動與技術協力創新試辦計畫」徵件公告",
+   "url": "https://www.cca.gov.tw/news-and-releases/news/35126.html",
+   "date": "2026-07-30",
+   "source": "氣候變遷署－其他消息",
+   "tags": [
+    "補助／徵件"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "115年度-環境部氣候署補(捐)助民間團體、傳播媒體及學校辦理環境保護相關活動或計畫",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/34400.html",
+   "date": "2026-03-02",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部氣候變遷署114年度安全及防護委員會會議紀錄暨執行成果報告",
+   "url": "https://www.cca.gov.tw/news-and-releases/news/34288.html",
+   "date": "2026-01-06",
+   "source": "氣候變遷署－其他消息",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部氣候變遷署對民間團體、傳播媒體及學校補（捐）助要點(114.09.03)",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/12583.html",
+   "date": "2025-09-03",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "補助／徵件",
+    "法規"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "114年度「補助溫室氣體減量管理及氣候變遷調適研究發展計畫」",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/13541.html",
+   "date": "2025-07-25",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "補助／徵件"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "114年度-環境部氣候署補(捐)助民間團體、傳播媒體及學校辦理環境保護相關活動或計畫",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/12677.html",
+   "date": "2024-12-17",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "113年度-環境部氣候署補(捐)助民間團體、傳播媒體及學校辦理環境保護相關活動或計畫",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/12585.html",
+   "date": "2024-10-30",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部氣候變遷署補（捐）助民間團體、傳播媒體及學校經費處理注意事項(113.02.05)",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/12581.html",
+   "date": "2024-10-30",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "補助／徵件"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "環境部氣候變遷署補（捐）助計畫支用單據事後審核及管控處理原則(113.02.05)",
+   "url": "https://www.cca.gov.tw/information-service/subsidy/12579.html",
+   "date": "2024-10-30",
+   "source": "氣候變遷署－補助公告專區",
+   "tags": [
+    "補助／徵件"
+   ],
+   "fetched": "2026-12-06"
+  },
+  {
+   "title": "【COP31氣候脈動．臺灣同行】金融與貿易日｜減碳承諾要兌現，資金必須先到位！",
+   "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14512",
+   "date": "1937-11-14",
+   "source": "環境部－首頁新聞",
+   "tags": [
+    "氣候／減碳"
+   ],
+   "fetched": "2026-12-06"
+  }
+ ],
+ "_說明": "以規則（HTML 解析＋關鍵字）從官方網站抓取，未使用 AI。標題與連結皆為原文；來源失敗時保留上次資料。"
+}

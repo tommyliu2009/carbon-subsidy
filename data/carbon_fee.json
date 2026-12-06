@@ -1,0 +1,25 @@
+{
+  "_說明": "碳費參數，全部取自官方來源；checked_on 為本站核對日。查不到的欄位一律寫「待官方公告」並標 verified=false。",
+  "checked_on": "2026-12-06",
+  "rates": {
+    "general": {"label": "一般費率", "twd_per_t": 300, "verified": true},
+    "A": {"label": "優惠費率A（行業別指定削減率）", "twd_per_t": 50, "verified": true},
+    "B": {"label": "優惠費率B（技術標竿指定削減率）", "twd_per_t": 100, "verified": true}
+  },
+  "rate_source": {"label": "環境部新聞稿：環境部公告「碳費徵收費率」（113-10-23）", "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/2756"},
+  "threshold_t": 25000,
+  "offset_cap_domestic": 0.10,
+  "offset_cap_foreign": 0.05,
+  "leak_coefficients": {"1": 0.2, "2": 0.4, "3": 0.6},
+  "law_sources": [
+    {"label": "氣候變遷因應法（全國法規資料庫）", "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020098"},
+    {"label": "碳費收費辦法（環境部主管法規查詢系統）", "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007914"},
+    {"label": "自主減量計畫管理辦法（環境部主管法規查詢系統）", "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007915"},
+    {"label": "氣候署碳費專區", "url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html"}
+  ],
+  "review_status": {
+    "text": "環境部於115-11-02召開第2屆碳費費率審議會，就「暫不調整費率」「僅調整一般費率」「一般費率與優惠費率同步調整」三方案交換意見，尚無共識，要求補充資料後續審。官網「審議情形」另列115-11-24第2次會議，截至核對日本站未查到已公告之結論；費率是否調整：待官方公告。",
+    "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14412",
+    "status_url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/carbon-fee-rate-committee/review-status/2309.html"
+  }
+}
