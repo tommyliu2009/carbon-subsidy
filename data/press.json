@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T00:01:10+08:00",
- "last_run_at": "2026-12-07T00:01:10+08:00",
+ "updated_at": "2026-12-07T05:35:09+08:00",
+ "last_run_at": "2026-12-07T05:35:09+08:00",
  "keep_days": 90,
  "rejected_by_rule": {
   "無關主題": 14
@@ -11,8 +11,8 @@
    "url": "https://www.moenv.gov.tw/",
    "kind": "official",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 15,
    "kept": 0,
    "error": ""
@@ -22,8 +22,8 @@
    "url": "https://feeds.feedburner.com/rsscna/politics",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -33,8 +33,8 @@
    "url": "https://feeds.feedburner.com/rsscna/finance",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -44,8 +44,8 @@
    "url": "https://feeds.feedburner.com/rsscna/local",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -55,8 +55,8 @@
    "url": "https://feeds.feedburner.com/rsscna/lifehealth",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -66,8 +66,8 @@
    "url": "https://feeds.feedburner.com/rsscna/technology",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -76,20 +76,20 @@
    "name": "自由時報－財經",
    "url": "https://news.ltn.com.tw/rss/business.xml",
    "kind": "rss",
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-12-07T00:01:10+08:00",
    "last_ok_at": "2026-12-07T00:01:10+08:00",
    "parsed": 40,
    "kept": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "udn-news": {
    "name": "聯合新聞網－要聞",
    "url": "https://udn.com/rssfeed/news/2/0?ch=news",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -99,8 +99,8 @@
    "url": "https://udn.com/rssfeed/news/2/6644?ch=news",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -110,8 +110,8 @@
    "url": "https://money.udn.com/rssfeed/news/1001/5591?ch=money",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -121,8 +121,8 @@
    "url": "https://news.pts.org.tw/xml/newsfeed.xml",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 25,
    "kept": 0,
    "error": ""
@@ -132,8 +132,8 @@
    "url": "https://newtalk.tw/rss/all",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 100,
    "kept": 0,
    "error": ""
@@ -143,8 +143,8 @@
    "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E8%B2%BB%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 100,
    "kept": 80,
    "error": ""
@@ -154,9 +154,9 @@
    "url": "https://news.google.com/rss/search?q=%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E7%AE%A1%E7%90%86%E5%9F%BA%E9%87%91%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
-   "parsed": 18,
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
+   "parsed": 17,
    "kept": 10,
    "error": ""
   },
@@ -165,8 +165,8 @@
    "url": "https://news.google.com/rss/search?q=%E8%87%AA%E4%B8%BB%E6%B8%9B%E9%87%8F%E8%A8%88%E7%95%AB%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 38,
    "kept": 18,
    "error": ""
@@ -176,8 +176,8 @@
    "url": "https://news.google.com/rss/search?q=%E6%B8%9B%E7%A2%B3%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 54,
    "kept": 4,
    "error": ""
@@ -187,9 +187,9 @@
    "url": "https://news.google.com/rss/search?q=%E6%B7%A8%E9%9B%B6%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
-   "parsed": 37,
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
+   "parsed": 39,
    "kept": 3,
    "error": ""
   },
@@ -198,9 +198,9 @@
    "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E7%9B%A4%E6%9F%A5%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
-   "parsed": 17,
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
+   "parsed": 16,
    "kept": 1,
    "error": ""
   },
@@ -209,8 +209,8 @@
    "url": "https://news.google.com/rss/search?q=%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E7%BD%B2%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-07T00:01:10+08:00",
-   "last_ok_at": "2026-12-07T00:01:10+08:00",
+   "fetched_at": "2026-12-07T05:35:09+08:00",
+   "last_ok_at": "2026-12-07T05:35:09+08:00",
    "parsed": 19,
    "kept": 2,
    "error": ""
@@ -650,6 +650,20 @@
    "source_id": "gn-0"
   },
   {
+   "title": "碳費費率調整 彭啓明憂大幅拉高費率影響傳產生存",
+   "media": "經濟日報",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IRDNHRXY2TktEMjhJZlNJcjdnd1NMWGFtNlVRZnV5dzVUYXhXdlhCMVg0Rk90ejk2S0h1aWNlTVZxbktJenJFSmhMYWFjZnFDVTM2b2lTOG1oQdIBX0FVX3lxTE1VXzk0QVpuUFEwWURubXZkME8xOFRUTTFoMWYzQ0k3M2Rmc3J3ZzR2NUFnRDF5ZXdIU0tEbWZ4RHVJSnJsZTk1S04wZVdVZlgwMjJicWp6cHBGQkJveDBR?oc=5",
+   "keywords": [
+    "碳費",
+    "碳費費率"
+   ],
+   "topics": [
+    "碳費"
+   ],
+   "source_id": "gn-0"
+  },
+  {
    "title": "碳費費率審議會 環境部提三大方案無共識",
    "media": "Rti 中央廣播電臺",
    "date": "2026-11-02",
@@ -737,20 +751,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tNnhkdS1oZm5vQ29MampyRHl5S1lmZEg2ZE9pN2w5bUJ4OS1Xc0pVS1Y1RnFHa0pVWDdaVXVCd1BoLUwwV01SWF95WUN5Qmk10gFWQVVfeXFMT0pmbHVXSWp4NElPUnM0RHRRczRCVlB0N0xKVFljQlZZNGdEZGlzX2NHVm54Z2JTVVNTam5DWlpVcEs1YndLR0NwR0NaMlFaOVpJRlN3Z2c?oc=5",
    "keywords": [
     "碳費"
-   ],
-   "topics": [
-    "碳費"
-   ],
-   "source_id": "gn-0"
-  },
-  {
-   "title": "碳費費率調整彭啓明憂大幅拉高費率影響傳產生存",
-   "media": "UDN",
-   "date": "2026-11-02",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VTHZIbFJIcV9xM1B5UTJ1S3FENVRXckllSDkwQ19aUVdYQnhySlhlSy1XeGRROGNDMk95Uy1HanFhamh4Y01JV1NoZm5BU2Ru?oc=5",
-   "keywords": [
-    "碳費",
-    "碳費費率"
    ],
    "topics": [
     "碳費"
