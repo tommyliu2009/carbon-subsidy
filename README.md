@@ -1,7 +1,7 @@
 # 減碳補助王-溫室氣體管理基金（預覽版）
 
 純靜態網站（HTML／CSS／JS＋JSON 資料，Python 建置），預定掛在 https://web4.subsidyking.tw/（GitHub Pages，`CNAME`＝`web4.subsidyking.tw`）。
-由仁禾管理顧問整理，非政府機關。目前為**預覽版**：每頁 `noindex,nofollow`、`robots.txt` 為 `Disallow: /`、不產生 `sitemap.xml` 與 `llms.txt`。
+由仁禾管理顧問整理，非政府機關。2026-12-07 已上線（`PREVIEW=False`）：頁面可被搜尋引擎收錄，`robots.txt` 允許抓取並指向 `sitemap.xml`，並提供 `llms.txt`。若需暫時改回預覽，把 `build.py` 頂端 `PREVIEW` 改回 `True` 後重建。
 
 ## 資料流程
 
