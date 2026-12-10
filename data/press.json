@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-10T05:38:17+08:00",
- "last_run_at": "2026-12-10T05:38:17+08:00",
+ "updated_at": "2026-12-11T05:35:10+08:00",
+ "last_run_at": "2026-12-11T05:35:10+08:00",
  "keep_days": 90,
  "rejected_by_rule": {
-  "無關主題": 13
+  "無關主題": 12
  },
  "per_source": {
   "moenv-enews": {
@@ -11,8 +11,8 @@
    "url": "https://www.moenv.gov.tw/",
    "kind": "official",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 15,
    "kept": 0,
    "error": ""
@@ -22,8 +22,8 @@
    "url": "https://feeds.feedburner.com/rsscna/politics",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -33,8 +33,8 @@
    "url": "https://feeds.feedburner.com/rsscna/finance",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -44,8 +44,8 @@
    "url": "https://feeds.feedburner.com/rsscna/local",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -55,8 +55,8 @@
    "url": "https://feeds.feedburner.com/rsscna/lifehealth",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -66,8 +66,8 @@
    "url": "https://feeds.feedburner.com/rsscna/technology",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -77,8 +77,8 @@
    "url": "https://news.ltn.com.tw/rss/business.xml",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 40,
    "kept": 0,
    "error": ""
@@ -88,8 +88,8 @@
    "url": "https://udn.com/rssfeed/news/2/0?ch=news",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -99,8 +99,8 @@
    "url": "https://udn.com/rssfeed/news/2/6644?ch=news",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -110,8 +110,8 @@
    "url": "https://money.udn.com/rssfeed/news/1001/5591?ch=money",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -121,8 +121,8 @@
    "url": "https://news.pts.org.tw/xml/newsfeed.xml",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 25,
    "kept": 0,
    "error": ""
@@ -132,8 +132,8 @@
    "url": "https://newtalk.tw/rss/all",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 100,
    "kept": 0,
    "error": ""
@@ -143,10 +143,10 @@
    "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E8%B2%BB%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
    "parsed": 100,
-   "kept": 82,
+   "kept": 80,
    "error": ""
   },
   "gn-1": {
@@ -154,9 +154,9 @@
    "url": "https://news.google.com/rss/search?q=%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E7%AE%A1%E7%90%86%E5%9F%BA%E9%87%91%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
-   "parsed": 17,
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
+   "parsed": 19,
    "kept": 9,
    "error": ""
   },
@@ -165,10 +165,10 @@
    "url": "https://news.google.com/rss/search?q=%E8%87%AA%E4%B8%BB%E6%B8%9B%E9%87%8F%E8%A8%88%E7%95%AB%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
-   "parsed": 43,
-   "kept": 18,
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
+   "parsed": 41,
+   "kept": 17,
    "error": ""
   },
   "gn-3": {
@@ -176,9 +176,9 @@
    "url": "https://news.google.com/rss/search?q=%E6%B8%9B%E7%A2%B3%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
-   "parsed": 59,
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
+   "parsed": 56,
    "kept": 3,
    "error": ""
   },
@@ -187,9 +187,9 @@
    "url": "https://news.google.com/rss/search?q=%E6%B7%A8%E9%9B%B6%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
-   "parsed": 46,
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
+   "parsed": 44,
    "kept": 3,
    "error": ""
   },
@@ -198,9 +198,9 @@
    "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E7%9B%A4%E6%9F%A5%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
-   "parsed": 18,
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
+   "parsed": 28,
    "kept": 0,
    "error": ""
   },
@@ -209,19 +209,19 @@
    "url": "https://news.google.com/rss/search?q=%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E7%BD%B2%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
    "ok": true,
-   "fetched_at": "2026-12-10T05:38:17+08:00",
-   "last_ok_at": "2026-12-10T05:38:17+08:00",
-   "parsed": 16,
-   "kept": 2,
+   "fetched_at": "2026-12-11T05:35:10+08:00",
+   "last_ok_at": "2026-12-11T05:35:10+08:00",
+   "parsed": 15,
+   "kept": 0,
    "error": ""
   }
  },
  "items": [
   {
-   "title": "國外碳權抵碳費陷兩難：門檻多、供給少，全球11.4億噸僅430萬噸可買【分析】",
-   "media": "Reccessary",
-   "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRS1xSFhLeWNDY0dHREs2M1VvdVFmSzQ2dENNeUdqaVFBemQ0eFhDWm9LdzVMYVJJTWhoMTFWdDdzZ3FkRV9JRW5rSloySXpGeUdYZENoN3E2UlRmM2dRMzZTZEl6TmlYQUVqNlhWUHNpU3R2LVhyZXVPOVMtYktnM2tmX1JFUkhRN2FDNUotLXJadw?oc=5",
+   "title": "碳費開徵迎挑戰! 高雄力推AI淨零雙軸轉型",
+   "media": "非凡新聞台",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByZm4tRXRnV1ducFdBLTc1WjRlbXppbld4TTFWYjM5Y0l0Yl95ZUZMbkdaaGtGMWcwVVFvemwwdXpfa2lUUjdndTJ6aWxVWHlPZEN2RGE0dnhZb2ZM?oc=5",
    "keywords": [
     "碳費"
    ],
@@ -231,10 +231,10 @@
    "source_id": "gn-0"
   },
   {
-   "title": "碳費開徵迎挑戰! 高雄力推AI淨零雙軸轉型",
-   "media": "非凡新聞台",
+   "title": "國外碳權抵碳費陷兩難：門檻多、供給少，全球11.4億噸僅430萬噸可買【分析】",
+   "media": "Reccessary",
    "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByZm4tRXRnV1ducFdBLTc1WjRlbXppbld4TTFWYjM5Y0l0Yl95ZUZMbkdaaGtGMWcwVVFvemwwdXpfa2lUUjdndTJ6aWxVWHlPZEN2RGE0dnhZb2ZM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRS1xSFhLeWNDY0dHREs2M1VvdVFmSzQ2dENNeUdqaVFBemQ0eFhDWm9LdzVMYVJJTWhoMTFWdDdzZ3FkRV9JRW5rSloySXpGeUdYZENoN3E2UlRmM2dRMzZTZEl6TmlYQUVqNlhWUHNpU3R2LVhyZXVPOVMtYktnM2tmX1JFUkhRN2FDNUotLXJadw?oc=5",
    "keywords": [
     "碳費"
    ],
@@ -336,10 +336,10 @@
    "source_id": "gn-0"
   },
   {
-   "title": "2026產業淨零成果發表登場 389廠取得碳費優惠資格",
-   "media": "Yahoo新聞",
+   "title": "產業淨零成果發表登場389廠取得碳費優惠資格",
+   "media": "MoneyDJ",
    "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOODhrczVhSVFvZk80Z3dMN25DVWdSTUVtMWxXNTgtc2tjSjgxZHUzOEVYOGd2bExxblpSWmJsaWx0SC1hY0ctLVVnbmNVVllHaDVtU2JkOTYtQ3h6cHAzbVVnQzZ0dENISkFXSFZodTlUVnlJMFQwNWRESm5rYWw1Umhmb25vQjZfX3ZYM3RCVXdKMWVWZE94MlUtaHo3Zzd0NFFaeVhiYnN1aXJaYXozMjRyVDNWNzdoVUhMbVRLOXZMcHlpT1A4U2Q0QVZwQnhpMVdQazJuN3RObjNqcDJ4M2Vkd0FYdkNHcUxYQThuMkVFSkY4YTJmVElwaktnYXRnRmNqcU5vS25yYTctTmdRVEZzenJBRWpFbnhvME4wNW9EU3JmbFRlNGdTMW5BR0pkdzJPeERZYkJQRmZOa1JSM1FB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGw2YUV2ZUhJeU9mSV8xalQycUxUYmVWdmtjU3hGakNOM3VJYWp3MWlXald3UHNtSW56dFpXNUhhQUF4RFdDWklyQmdKNEpGUmRIS0dkNjktUGRmMEhieF9fdV9VYURwckNHTUJsS2pmNHNHMVFxbF9fTGpmSUxDU1gwTk1MdllLMG9DWXRRLWRfUQ?oc=5",
    "keywords": [
     "碳費"
    ],
@@ -622,24 +622,10 @@
    "source_id": "gn-0"
   },
   {
-   "title": "碳費費率調整審議無共識 環團：優惠費率B門檻過低",
-   "media": "自由時報",
-   "date": "2026-11-03",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jNnBxMFY3VlRTSldDTzZySmZjVkcxSVJXeWFpbkFXVGpvWW9TS1NMaExBckx0WnNxOTlsN1phNTY1NGpZTm1VWEpVdG1CakxvNTR6WE9YNDFFMm_SAWBBVV95cUxNQmlsSjFBWWxoWTFOMHhCTEZyWldSek5OTEtUcGNER211MlhjTTFsY0ZTOWtVOXdWOUdDWXh0LUszSDRERm16b21uVnZYbXNUYUVYUzJlVU0wT2RZUkhHMWE?oc=5",
-   "keywords": [
-    "碳費",
-    "碳費費率"
-   ],
-   "topics": [
-    "碳費"
-   ],
-   "source_id": "gn-0"
-  },
-  {
    "title": "碳費調整 拋出三選項",
-   "media": "UDN",
+   "media": "經濟日報",
    "date": "2026-11-03",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfTDNYUy1FZG9NZXJBUXVUbjY1M296eU82T0VfMFpWRU0tMUJQemwyVWZUMldMeFBkQkN4bVAzQm1CeWROVWp1UEhLVkRpU3B20gFWQVVfeXFMUDJ5czlVOTRMcFFSczVtMFlCVFJ2Q2JmTDRLZnhoWlVWak5pTG0xM3c0S3gzbEY4akZTcFB4dkZVRVY0QlBKWDRrV2Vzb1QzcUdVbzlQT1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5STTgxM3hFelF6Zm83VUFPYzdnUTIwMUFYdlZYTDI3Qm43VVhrQXFoRDk2ZThRNE1EYllfSTNzQjJTaVRsQktub0I3ZXBkQnAtV3g0T1c5QlB5d9IBX0FVX3lxTFBfanRaaldyVGZTZG1tcFFOc1NtT05OZHB0Q25iY3FpWnRwNFUzQlMxbGkzbURTS1pRemJFSmdRaEdJOWhsbnF4U2N4cmpGbU02TmFTWDNNU2RRS2xoSkxF?oc=5",
    "keywords": [
     "碳費"
    ],
@@ -769,20 +755,6 @@
    "source_id": "gn-0"
   },
   {
-   "title": "碳費費率調整 彭啓明憂大幅拉高費率影響傳產生存",
-   "media": "經濟日報",
-   "date": "2026-11-02",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IRDNHRXY2TktEMjhJZlNJcjdnd1NMWGFtNlVRZnV5dzVUYXhXdlhCMVg0Rk90ejk2S0h1aWNlTVZxbktJenJFSmhMYWFjZnFDVTM2b2lTOG1oQdIBX0FVX3lxTE1VXzk0QVpuUFEwWURubXZkME8xOFRUTTFoMWYzQ0k3M2Rmc3J3ZzR2NUFnRDF5ZXdIU0tEbWZ4RHVJSnJsZTk1S04wZVdVZlgwMjJicWp6cHBGQkJveDBR?oc=5",
-   "keywords": [
-    "碳費",
-    "碳費費率"
-   ],
-   "topics": [
-    "碳費"
-   ],
-   "source_id": "gn-0"
-  },
-  {
    "title": "碳費費率審議會 環境部提三大方案無共識",
    "media": "Rti 中央廣播電臺",
    "date": "2026-11-02",
@@ -877,12 +849,40 @@
    "source_id": "gn-0"
   },
   {
+   "title": "碳費費率調整 彭啓明憂大幅拉高費率影響傳產生存",
+   "media": "UDN",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VTHZIbFJIcV9xM1B5UTJ1S3FENVRXckllSDkwQ19aUVdYQnhySlhlSy1XeGRROGNDMk95Uy1HanFhamh4Y01JV1NoZm5BU2Ru0gFWQVVfeXFMTl9VSUc3NlJmRFBQdEVRcy15SGJQVGlwS3VnNjhsUnlpdnZKaWVTSlNUWTNSekZELXFqQ3Zqak1XS0k5Z2JtRnJXQm5yWUYxUG9PeXpFQ1E?oc=5",
+   "keywords": [
+    "碳費",
+    "碳費費率"
+   ],
+   "topics": [
+    "碳費"
+   ],
+   "source_id": "gn-0"
+  },
+  {
    "title": "【新聞稿】碳費優惠門檻低 企業減碳不用心",
    "media": "公民行動影音紀錄資料庫",
    "date": "2026-11-02",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94MEpRVnc1cjNqOHozSzgydnFybjFQTElEUWNYYkpmOWJCMHo5RHdRMDdzb29GTExFbzRXU1JwQTQwTUFHY21uQUVHZ1h2Y0YxRFAw?oc=5",
    "keywords": [
     "碳費"
+   ],
+   "topics": [
+    "碳費"
+   ],
+   "source_id": "gn-0"
+  },
+  {
+   "title": "碳費費率調整審議無共識 環團：優惠費率B門檻過低",
+   "media": "Yahoo新聞",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOVXY0cDY2cU45Q0FZWUhSei1HV3J3T1gyZ2pzZ0FMbS1aQmNjZW5xb1g1RnNpZVdDYXY1V1NNNzZNNmtUdl9YUkptUE5CaHpoN1VGNWNsY2ptMGE0WGlXS256MDQxU0M3WEFOVEp1LTlxYkZNNndwa0tEU2Rjbmt1Uk5nQ2ZVZlRSbi1WakFFa3ZidGZkcjdsNDJodEZxTnZlZE9IaFNTcHdXbEF2U0J2Vjg2YkFlUjN5cUFpb19ZMDVKTkw1ZUN4cUJLVUh0eUxaZDZSS296a00xWWhnalI2d2tablFHY1R0YktyZVdlY01qcnl4TG95WEFySUdCN0pjaXRCV1RIbjgxbTFQVVBfUlRqSVJNQjJqVzVESkJRNWtNLWpzSHpTOURIeDAyZm1VSVB1c3lDMGQtMUptZUVBeFQ5T3BxanMyd2ZoU1dpRVRSTlU?oc=5",
+   "keywords": [
+    "碳費",
+    "碳費費率"
    ],
    "topics": [
     "碳費"
@@ -1164,10 +1164,10 @@
    "source_id": "gn-0"
   },
   {
-   "title": "彭啓明：碳費助公正轉型擬規劃部落可直接申請",
-   "media": "中央社 CNA",
+   "title": "彭啓明：碳費助公正轉型 擬規劃部落可直接申請",
+   "media": "放言Fount Media",
    "date": "2026-10-05",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CaEctMkJMNEl3Ukd4RkNOa2NGQk0zOFZCWmQ1R1RfS18xcnQ2bzNpcTN4TlVvRDJsNEVoNjVGNnMxa0N1MEtOWEtSRDlhcUx3LXBKOXhlNFVmR00xcGdB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NTjNoQklaeEp0U3Y4QzY0NnVIZXFHblFOX2FrSFgwekRXUzdrb0JyNm5DbkNOa2JjRXA0NzB3cXgwM3BGQ1ZyRDFibjBjeGd4aUE?oc=5",
    "keywords": [
     "碳費"
    ],
