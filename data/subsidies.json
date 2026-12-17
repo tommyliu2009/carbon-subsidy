@@ -1,9 +1,9 @@
 {
  "meta": {
   "built_from": "subsidies_latest.json",
-  "shared_generated_at": "2026-12-17T03:57:22+08:00",
+  "shared_generated_at": "2026-12-18T03:50:42+08:00",
   "curated_verified_on": "2026-12-06",
-  "built_at": "2026-12-17T05:35:20+08:00",
+  "built_at": "2026-12-18T05:35:18+08:00",
   "count_main": 9,
   "count_other": 13
  },
@@ -243,6 +243,31 @@
    "origin": "shared",
    "link_status": "正常",
    "why": "",
+   "level": "中央"
+  },
+  {
+   "id": "sk-548328",
+   "name": "116年度以人文社會為核心建構淨零社會力計畫",
+   "org": "國家科學及技術委員會人文及社會科學研究發展處",
+   "audience": [
+    "學校"
+   ],
+   "audience_text": "符合國科會補助專題研究計畫作業要點之大專校院、研究機構及計畫主持人",
+   "status": "開放中",
+   "deadline": "2027-01-25",
+   "deadline_text": "",
+   "summary": "單一整合型計畫，學門代碼HZZ26-人社淨零；10/30舉辦徵件說明會；115/12/9前依徵求公告備函申請，依審查結果及預算擇優補助。",
+   "source_url": "https://www.nstc.gov.tw/hum/ch/detail/04d5e256-29b2-4844-941d-16eb3b4fbef6",
+   "source_label": "原始公告／法規（經補助王資料核對）",
+   "published": "",
+   "data_date": "2026-12-17",
+   "section": "other",
+   "fund": "other",
+   "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
+   "kind": "公告",
+   "origin": "shared",
+   "link_status": "正常",
+   "why": "國科會人社處的淨零相關研究計畫。",
    "level": "中央"
   },
   {
@@ -521,31 +546,6 @@
    "link_status": "正常",
    "why": "臺北市的淨零科技主題研發補助。",
    "level": "地方"
-  },
-  {
-   "id": "sk-548328",
-   "name": "116年度以人文社會為核心建構淨零社會力計畫",
-   "org": "國家科學及技術委員會人文及社會科學研究發展處",
-   "audience": [
-    "學校"
-   ],
-   "audience_text": "符合國科會補助專題研究計畫作業要點之大專校院、研究機構及計畫主持人",
-   "status": "已截止",
-   "deadline": "2026-12-09",
-   "deadline_text": "",
-   "summary": "單一整合型計畫，學門代碼HZZ26-人社淨零；10/30舉辦徵件說明會；115/12/9前依徵求公告備函申請，依審查結果及預算擇優補助。",
-   "source_url": "https://www.nstc.gov.tw/hum/ch/detail/53e368e3-4b61-4f6e-aa77-85f9a4d20454",
-   "source_label": "原始公告／法規（經補助王資料核對）",
-   "published": "",
-   "data_date": "2026-12-09",
-   "section": "other",
-   "fund": "other",
-   "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
-   "kind": "公告",
-   "origin": "shared",
-   "link_status": "正常",
-   "why": "國科會人社處的淨零相關研究計畫。",
-   "level": "中央"
   },
   {
    "id": "sk-793827",
