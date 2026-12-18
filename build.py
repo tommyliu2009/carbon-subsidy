@@ -88,7 +88,7 @@ def org_ld():
             "sameAs": [LINE_URL]}
 
 def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None, extra_body=''):
-    title = f'{SITE}--仁禾管理顧問｜{subtitle}'
+    title = f'減碳補助王｜{subtitle}'
     url = BASE if fname == 'index.html' else BASE + fname
     robots = '<meta name="robots" content="noindex,nofollow">\n' if PREVIEW else ''
     graph = [org_ld(),
@@ -96,6 +96,10 @@ def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None
               "description": "彙整溫室氣體管理基金（碳費收入）支用的補助與計畫、碳費說明與簡易試算、官方公告。非政府機關，內容以官方公告為準。"},
              {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "isPartOf": {"@id": BASE + "#website"},
               "dateModified": BUILD.date().isoformat(), "inLanguage": "zh-Hant-TW"}]
+    crumbs = [{"@type": "ListItem", "position": 1, "name": "減碳補助王", "item": BASE}]
+    if fname != 'index.html':
+        crumbs.append({"@type": "ListItem", "position": 2, "name": subtitle, "item": url})
+    graph.append({"@type": "BreadcrumbList", "itemListElement": crumbs})
     graph += (jsonld_extra or [])
     ld = safe_json({"@context": "https://schema.org", "@graph": graph})
     nav = ''.join(f'<a href="{h}"' + (' aria-current="page"' if h == fname else '') + f'>{t}</a>' for h, t in NAV)
@@ -118,7 +122,11 @@ def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{BASE}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{BASE}og.png">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -293,8 +301,8 @@ def build_index():
 '''
     ld = [{"@type": "ItemList", "@id": BASE + "#latest", "name": SITE + " 補助精選",
            "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": i["name"], "url": i["source_url"]} for n, i in enumerate(feat)]}]
-    desc = '減碳補助王：整理溫室氣體管理基金（碳費收入）支用的補助、專案貸款與計畫，附碳費說明與簡易試算、官方公告與申請攻略；每筆附官方來源與資料日期。'
-    return page('index.html', '溫室氣體管理基金補助、碳費說明與試算', desc, body, ld,
+    desc = '減碳補助王（仁禾管理顧問整理）：整理溫室氣體管理基金（碳費收入）支用的補助、專案貸款與計畫，附碳費說明與簡易試算、官方公告與申請攻略。'
+    return page('index.html', '溫室氣體管理基金補助與碳費試算', desc, body, ld,
                 lead='溫室氣體管理基金（碳費收入）支用哪些補助與計畫、誰能申請、何時公告與截止，一站查詢。')
 
 # ───────────── 補助總表 ─────────────
