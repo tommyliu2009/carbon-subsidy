@@ -125,7 +125,8 @@ def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None
 <meta property="og:image" content="{BASE}og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}">
+<meta name="twitter:description" content="{E(desc)}">
 <meta name="twitter:image" content="{BASE}og.png">
 <script type="application/ld+json">{ld}</script>
 </head>
