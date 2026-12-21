@@ -1,9 +1,9 @@
 {
  "meta": {
   "built_from": "subsidies_latest.json",
-  "shared_generated_at": "2026-12-21T03:45:16+08:00",
+  "shared_generated_at": "2026-12-22T03:58:44+08:00",
   "curated_verified_on": "2026-12-06",
-  "built_at": "2026-12-21T05:35:15+08:00",
+  "built_at": "2026-12-22T05:35:34+08:00",
   "count_main": 9,
   "count_other": 13
  },
@@ -186,7 +186,7 @@
    "fund_note": "直接由環境部／氣候署辦理，但官方公告未載明經費是否由溫室氣體管理基金支應：未經核實。",
    "kind": "公告",
    "origin": "shared",
-   "link_status": "正常",
+   "link_status": "連線失敗",
    "why": "",
    "level": "中央"
   },
@@ -266,7 +266,7 @@
    "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
    "kind": "公告",
    "origin": "shared",
-   "link_status": "正常",
+   "link_status": "連線失敗",
    "why": "國科會人社處的淨零相關研究計畫。",
    "level": "中央"
   },
@@ -291,7 +291,7 @@
    "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
    "kind": "公告",
    "origin": "shared",
-   "link_status": "正常",
+   "link_status": "連線失敗",
    "why": "經濟部產業發展署的中小型製造業低碳輔導。",
    "level": "中央"
   },
@@ -316,7 +316,7 @@
    "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
    "kind": "公告",
    "origin": "shared",
-   "link_status": "正常",
+   "link_status": "連線失敗",
    "why": "經濟部中小及新創企業署的碳健檢服務，屬企業減碳輔導。",
    "level": "中央"
   },
@@ -335,7 +335,7 @@
    "source_url": "https://lawsearch.chcg.gov.tw/GLRSNEWSOUT/LawContent.aspx?id=GL000468",
    "source_label": "原始公告／法規（經補助王資料核對）",
    "published": "",
-   "data_date": "2026-12-21",
+   "data_date": "2026-12-22",
    "section": "other",
    "fund": "other",
    "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
