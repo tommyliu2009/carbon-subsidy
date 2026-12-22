@@ -1,18 +1,16 @@
 {
- "updated_at": "2026-12-22T05:35:10+08:00",
- "last_run_at": "2026-12-22T05:35:10+08:00",
+ "updated_at": "2026-12-23T05:35:06+08:00",
+ "last_run_at": "2026-12-23T05:35:06+08:00",
  "keep_days": 90,
- "rejected_by_rule": {
-  "無關主題": 22
- },
+ "rejected_by_rule": {},
  "per_source": {
   "moenv-enews": {
    "name": "環境部新聞專區",
    "url": "https://www.moenv.gov.tw/",
    "kind": "official",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 15,
    "kept": 0,
    "error": ""
@@ -22,8 +20,8 @@
    "url": "https://feeds.feedburner.com/rsscna/politics",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -33,8 +31,8 @@
    "url": "https://feeds.feedburner.com/rsscna/finance",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -44,8 +42,8 @@
    "url": "https://feeds.feedburner.com/rsscna/local",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -55,8 +53,8 @@
    "url": "https://feeds.feedburner.com/rsscna/lifehealth",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -66,8 +64,8 @@
    "url": "https://feeds.feedburner.com/rsscna/technology",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -77,8 +75,8 @@
    "url": "https://news.ltn.com.tw/rss/business.xml",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 40,
    "kept": 0,
    "error": ""
@@ -88,8 +86,8 @@
    "url": "https://udn.com/rssfeed/news/2/0?ch=news",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -99,8 +97,8 @@
    "url": "https://udn.com/rssfeed/news/2/6644?ch=news",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -110,8 +108,8 @@
    "url": "https://money.udn.com/rssfeed/news/1001/5591?ch=money",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -121,8 +119,8 @@
    "url": "https://news.pts.org.tw/xml/newsfeed.xml",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 25,
    "kept": 0,
    "error": ""
@@ -132,8 +130,8 @@
    "url": "https://newtalk.tw/rss/all",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-22T05:35:10+08:00",
-   "last_ok_at": "2026-12-22T05:35:10+08:00",
+   "fetched_at": "2026-12-23T05:35:06+08:00",
+   "last_ok_at": "2026-12-23T05:35:06+08:00",
    "parsed": 100,
    "kept": 0,
    "error": ""
@@ -142,78 +140,78 @@
    "name": "Google News 搜尋「碳費」",
    "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E8%B2%BB%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-12-22T05:35:10+08:00",
    "last_ok_at": "2026-12-22T05:35:10+08:00",
    "parsed": 100,
    "kept": 66,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gn-1": {
    "name": "Google News 搜尋「溫室氣體管理基金」",
    "url": "https://news.google.com/rss/search?q=%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94%E7%AE%A1%E7%90%86%E5%9F%BA%E9%87%91%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-12-22T05:35:10+08:00",
    "last_ok_at": "2026-12-22T05:35:10+08:00",
    "parsed": 15,
    "kept": 7,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gn-2": {
    "name": "Google News 搜尋「自主減量計畫」",
    "url": "https://news.google.com/rss/search?q=%E8%87%AA%E4%B8%BB%E6%B8%9B%E9%87%8F%E8%A8%88%E7%95%AB%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-12-22T05:35:10+08:00",
    "last_ok_at": "2026-12-22T05:35:10+08:00",
    "parsed": 36,
    "kept": 14,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gn-3": {
    "name": "Google News 搜尋「減碳補助」",
    "url": "https://news.google.com/rss/search?q=%E6%B8%9B%E7%A2%B3%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-12-22T05:35:10+08:00",
    "last_ok_at": "2026-12-22T05:35:10+08:00",
    "parsed": 62,
    "kept": 4,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gn-4": {
    "name": "Google News 搜尋「淨零 補助」",
    "url": "https://news.google.com/rss/search?q=%E6%B7%A8%E9%9B%B6%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-12-22T05:35:10+08:00",
    "last_ok_at": "2026-12-22T05:35:10+08:00",
    "parsed": 27,
    "kept": 5,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gn-5": {
    "name": "Google News 搜尋「碳盤查 補助」",
    "url": "https://news.google.com/rss/search?q=%E7%A2%B3%E7%9B%A4%E6%9F%A5%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-12-22T05:35:10+08:00",
    "last_ok_at": "2026-12-22T05:35:10+08:00",
    "parsed": 28,
    "kept": 1,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gn-6": {
    "name": "Google News 搜尋「氣候變遷署 補助」",
    "url": "https://news.google.com/rss/search?q=%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E7%BD%B2%20%E8%A3%9C%E5%8A%A9%20when%3A90d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "kind": "google",
-   "ok": true,
+   "ok": false,
    "fetched_at": "2026-12-22T05:35:10+08:00",
    "last_ok_at": "2026-12-22T05:35:10+08:00",
    "parsed": 16,
    "kept": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  },
  "items": [
