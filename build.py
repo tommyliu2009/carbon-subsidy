@@ -90,7 +90,7 @@ def org_ld():
 def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None, extra_body=''):
     title = f'減碳補助王｜{subtitle}'
     url = BASE if fname == 'index.html' else BASE + fname
-    robots = '<meta name="robots" content="noindex,nofollow">\n' if PREVIEW else '<meta name="robots" content="index, follow, max-image-preview:large">\n'
+    robots = '<meta name="robots" content="noindex,nofollow">\n' if (PREVIEW or fname == '404.html') else '<meta name="robots" content="index, follow, max-image-preview:large">\n'
     graph = [org_ld(),
              {"@type": "WebSite", "@id": BASE + "#website", "url": BASE, "name": SITE, "inLanguage": "zh-Hant-TW", "publisher": {"@id": BASE + "#org"},
               "description": "彙整溫室氣體管理基金（碳費收入）支用的補助與計畫、碳費說明與簡易試算、官方公告。非政府機關，內容以官方公告為準。"},
