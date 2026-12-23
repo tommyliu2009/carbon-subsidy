@@ -67,9 +67,9 @@ ITEMS = SUBS['items']
 CHECKED = FEE['checked_on']
 
 # ───────────── 共用片段 ─────────────
-HEADAD = f'<div class="headad"><b>仁禾管理顧問</b><a href="mailto:{EMAIL}">{EMAIL}</a><span>Line 帳號: {LINE_ID}</span></div>'
-MAD = f'<div class="mad"><b>仁禾管理顧問</b><a href="mailto:{EMAIL}">{EMAIL}</a><span>Line 帳號: {LINE_ID}</span></div>'
-AD = f'<div class="ad"><div class="ad-name">仁禾管理顧問</div><div class="ad-contact"><a href="mailto:{EMAIL}">{EMAIL}</a><br>Line 帳號: {LINE_ID}</div></div>'
+HEADAD = f'<div class="headad"><b>仁禾資訊管理</b><a href="mailto:{EMAIL}">{EMAIL}</a><span>Line 帳號: {LINE_ID}</span></div>'
+MAD = f'<div class="mad"><b>仁禾資訊管理</b><a href="mailto:{EMAIL}">{EMAIL}</a><span>Line 帳號: {LINE_ID}</span></div>'
+AD = f'<div class="ad"><div class="ad-name">仁禾資訊管理</div><div class="ad-contact"><a href="mailto:{EMAIL}">{EMAIL}</a><br>Line 帳號: {LINE_ID}</div></div>'
 CONSULT_URL = 'https://web18.subsidyking.tw/'
 CTA = (f'<div class="cta"><a class="btn primary" href="{CONSULT_URL}" target="_blank" rel="noopener">找顧問協助申請 ↗</a>'
        f'<a class="btn" href="mailto:{EMAIL}">寄信諮詢</a></div>')
@@ -83,7 +83,7 @@ FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox
            "%3Ctext x='50' y='72' font-size='64' text-anchor='middle' fill='white'%3E碳%3C/text%3E%3C/svg%3E")
 
 def org_ld():
-    return {"@type": "Organization", "@id": BASE + "#org", "name": "仁禾管理顧問", "url": BASE, "email": EMAIL,
+    return {"@type": "Organization", "@id": BASE + "#org", "name": "仁禾資訊管理", "url": BASE, "email": EMAIL,
             "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "email": EMAIL, "availableLanguage": ["zh-TW"]},
             "sameAs": [LINE_URL]}
 
@@ -149,9 +149,9 @@ def page(fname, subtitle, desc, body, jsonld_extra=None, heading=None, lead=None
 </div></main>
 <footer>
   <div class="wrap">
-    <div class="rel"><b>相關網站：</b><a href="https://web7.subsidyking.tw/" target="_blank" rel="noopener">節能補助王（節能、ESCO、能源署補助）</a>｜<a href="https://web18.subsidyking.tw/" target="_blank" rel="noopener">仁禾管理顧問</a>｜<a href="https://www.subsidyking.tw/" target="_blank" rel="noopener">補助王</a>｜<a href="https://www.bidking.tw/" target="_blank" rel="noopener">標案王</a></div>
+    <div class="rel"><b>相關網站：</b><a href="https://web7.subsidyking.tw/" target="_blank" rel="noopener">節能補助王（節能、ESCO、能源署補助）</a>｜<a href="https://web18.subsidyking.tw/" target="_blank" rel="noopener">仁禾資訊管理</a>｜<a href="https://www.subsidyking.tw/" target="_blank" rel="noopener">補助王</a>｜<a href="https://www.bidking.tw/" target="_blank" rel="noopener">標案王</a></div>
     <div class="rel">聯絡：<a href="mailto:{EMAIL}">{EMAIL}</a>｜<a href="{CONSULT_URL}" target="_blank" rel="noopener">找顧問協助申請</a></div>
-    <div class="disc">本站由仁禾管理顧問整理，<b>非政府機關</b>。內容摘自環境部、氣候變遷署與全國法規資料庫等官方來源，每筆附原文連結與資料日期；碳費試算僅供估算，一切以環境部公告為準。標「未經核實」者表示無法由官方文件確認。網站建置：{BUILD.strftime('%Y-%m-%d')}。</div>
+    <div class="disc">本站由仁禾資訊管理整理，<b>非政府機關</b>。內容摘自環境部、氣候變遷署與全國法規資料庫等官方來源，每筆附原文連結與資料日期；碳費試算僅供估算，一切以環境部公告為準。標「未經核實」者表示無法由官方文件確認。網站建置：{BUILD.strftime('%Y-%m-%d')}。</div>
   </div>
 </footer>
 {extra_body}</body>
@@ -297,12 +297,12 @@ def build_index():
 <section class="blk">
   <h2>需要協助申請？</h2>
   <div class="adrow">{AD}
-    <div><p>補助申請文件準備、碳費與自主減量計畫的評估，可洽仁禾管理顧問。</p>{CTA}</div></div>
+    <div><p>補助申請文件準備、碳費與自主減量計畫的評估，可洽仁禾資訊管理。</p>{CTA}</div></div>
 </section>
 '''
     ld = [{"@type": "ItemList", "@id": BASE + "#latest", "name": SITE + " 補助精選",
            "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": i["name"], "url": i["source_url"]} for n, i in enumerate(feat)]}]
-    desc = '減碳補助王（仁禾管理顧問整理）：整理溫室氣體管理基金（碳費收入）支用的補助、專案貸款與計畫，附碳費說明與簡易試算、官方公告與申請攻略。'
+    desc = '減碳補助王（仁禾資訊管理整理）：整理溫室氣體管理基金（碳費收入）支用的補助、專案貸款與計畫，附碳費說明與簡易試算、官方公告與申請攻略。'
     return page('index.html', '溫室氣體管理基金補助與碳費試算', desc, body, ld,
                 lead='溫室氣體管理基金（碳費收入）支用哪些補助與計畫、誰能申請、何時公告與截止，一站查詢。')
 
@@ -501,7 +501,7 @@ def build_fee():
     <li>減量額度的扣除比率換算（辦法第9條）：試算工具請自行填入換算後的可扣除量，以免誤算。</li>
   </ul>
 </section>
-<section class="blk"><h2>需要協助評估？</h2><div class="adrow">{AD}<div><p>自主減量計畫、碳費試算與補助申請，可洽仁禾管理顧問。</p>{CTA}</div></div></section>
+<section class="blk"><h2>需要協助評估？</h2><div class="adrow">{AD}<div><p>自主減量計畫、碳費試算與補助申請，可洽仁禾資訊管理。</p>{CTA}</div></div></section>
 '''
     desc = '碳費白話說明與簡易試算：誰要繳、怎麼算、一般費率300元與優惠費率A 50元、B 100元、自主減量計畫條件；費率與公式皆附環境部、全國法規資料庫出處與核對日期。'
     return page('carbon-fee.html', '碳費說明與簡易試算', desc, body, heading='碳費說明與簡易試算',
@@ -622,7 +622,7 @@ FAQ = [
   '依氣候署支用專區：貸款額度上限為計畫經費80%、最高5,000萬元；期限5年、本金寬限最長2年；信用保證最高9成；利息補貼年利率1%、最長5年。用途為購置轉換低碳燃料、負排放技術、提升能源效率、使用再生能源、製程改善等設備。金融及保險業、特殊娛樂業不適用。',
   [('氣候署支用專區－專案貸款', CCA_LOAN)]),
  ('這個網站是政府網站嗎？可以代辦嗎？',
-  '本站由仁禾管理顧問整理，不是政府機關，內容以官方公告為準。需要申請文件準備或評估協助，可透過頁面下方的聯絡方式洽詢。',
+  '本站由仁禾資訊管理整理，不是政府機關，內容以官方公告為準。需要申請文件準備或評估協助，可透過頁面下方的聯絡方式洽詢。',
   [('關於本站', 'about.html')]),
 ]
 
@@ -714,7 +714,7 @@ def build_guide():
   <h2>常見問題</h2>
   {faq_html}
 </section>
-<section class="blk"><h2>需要協助準備？</h2><div class="adrow">{AD}<div><p>計畫書撰寫、文件準備與申請評估，可洽仁禾管理顧問。</p>{CTA}</div></div></section>
+<section class="blk"><h2>需要協助準備？</h2><div class="adrow">{AD}<div><p>計畫書撰寫、文件準備與申請評估，可洽仁禾資訊管理。</p>{CTA}</div></div></section>
 '''
     desc = '溫室氣體管理基金補助、專案貸款與自主減量計畫的申請流程、文件清單與常見問題，內容皆出自環境部／氣候署公告與法規並附出處。'
     return page('guide.html', '申請攻略與常見問題', desc, body, ld, heading='申請攻略與常見問題',
@@ -727,7 +727,7 @@ def build_about():
     body = f'''
 <section class="blk">
   <h2>本站是什麼</h2>
-  <p>「{SITE}」由<b>仁禾管理顧問</b>建置與維護，整理環境部、氣候變遷署與全國法規資料庫公開的資訊，聚焦在<b>溫室氣體管理基金</b>（碳費收入）支用的補助與計畫、碳費制度說明與簡易試算。<b>本站不是政府機關</b>，內容以官方公告為準；若與官方不一致，以官方為準。</p>
+  <p>「{SITE}」由<b>仁禾資訊管理</b>建置與維護，整理環境部、氣候變遷署與全國法規資料庫公開的資訊，聚焦在<b>溫室氣體管理基金</b>（碳費收入）支用的補助與計畫、碳費制度說明與簡易試算。<b>本站不是政府機關</b>，內容以官方公告為準；若與官方不一致，以官方為準。</p>
   <p>節能設備、ESCO 與能源署補助請見<a href="https://web7.subsidyking.tw/" target="_blank" rel="noopener">節能補助王</a>。</p>
 </section>
 <section class="blk" id="sources">
@@ -756,11 +756,11 @@ def build_about():
 </section>
 <section class="blk" id="disclaimer">
   <h2>免責聲明</h2>
-  <p>本站由仁禾管理顧問整理，非政府機關。補助資格、金額、期限與碳費費率以主辦單位及環境部最新公告為準；碳費試算僅供估算，不構成法律、會計或申請結果的保證。使用本站資訊所生之決策，請先向官方核實。</p>
+  <p>本站由仁禾資訊管理整理，非政府機關。補助資格、金額、期限與碳費費率以主辦單位及環境部最新公告為準；碳費試算僅供估算，不構成法律、會計或申請結果的保證。使用本站資訊所生之決策，請先向官方核實。</p>
 </section>
 <section class="blk"><h2>聯絡</h2><div class="adrow">{AD}<div><p>資料有誤或想詢問申請協助，歡迎來信。</p>{CTA}</div></div></section>
 '''
-    desc = '減碳補助王的資料來源、更新頻率、收錄規則與免責聲明：本站由仁禾管理顧問整理，非政府機關。'
+    desc = '減碳補助王的資料來源、更新頻率、收錄規則與免責聲明：本站由仁禾資訊管理整理，非政府機關。'
     return page('about.html', '關於本站與資料來源', desc, body, heading='關於本站與資料來源',
                 lead='資料從哪裡來、多久更新、怎麼分類，以及免責聲明。')
 
@@ -810,7 +810,7 @@ def main():
         write('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n')
         urls = ''.join(f'<url><loc>{BASE if p == "index.html" else BASE + p}</loc><lastmod>{BUILD.date().isoformat()}</lastmod></url>' for p in pages)
         write('sitemap.xml', f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
-        write('llms.txt', f'# {SITE}\n\n> 整理溫室氣體管理基金（碳費收入）支用的補助與計畫、碳費說明與簡易試算、官方公告與申請攻略。由仁禾管理顧問整理，非政府機關，內容以環境部公告為準。\n\n'
+        write('llms.txt', f'# {SITE}\n\n> 整理溫室氣體管理基金（碳費收入）支用的補助與計畫、碳費說明與簡易試算、官方公告與申請攻略。由仁禾資訊管理整理，非政府機關，內容以環境部公告為準。\n\n'
               + ''.join(f'- {t}: {BASE + (h if h != "index.html" else "")}\n' for h, t in NAV)
               + f'\n聯絡：{EMAIL}\n資料核對日：{CHECKED}\n')
     print(f"建置完成（PREVIEW={PREVIEW}，輸出到 {OUT}）：{len(pages)+1} 頁；補助 {len(ITEMS)} 筆；公告 {len(NEWS['items'])} 則；新聞 {len(PRESS['items'])} 則")
