@@ -812,7 +812,17 @@ def main():
         write('sitemap.xml', f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
         write('llms.txt', f'# {SITE}\n\n> 整理溫室氣體管理基金（碳費收入）支用的補助與計畫、碳費說明與簡易試算、官方公告與申請攻略。由仁禾資訊管理整理，非政府機關，內容以環境部公告為準。\n\n'
               + ''.join(f'- {t}: {BASE + (h if h != "index.html" else "")}\n' for h, t in NAV)
-              + f'\n聯絡：{EMAIL}\n資料核對日：{CHECKED}\n')
+              + '\n## 資料來源\n'
+              + '- 全國法規資料庫：氣候變遷因應法、溫室氣體減量技術及氣候變遷調適補助辦法\n'
+              + '- 環境部主管法規：碳費收費辦法、自主減量計畫管理辦法、溫室氣體管理基金專案貸款信用保證及利息補貼實施要點\n'
+              + '- 環境部氣候變遷署：碳費專區、溫室氣體管理基金支用專區、補助公告專區\n'
+              + '- 環境部新聞專區：碳費徵收費率與費率檢討相關公告\n'
+              + '- 新聞區：各媒體公開 RSS 與 Google News RSS 關鍵字搜尋（僅標題與連結）\n'
+              + f'- 各來源核對日期詳見 {BASE}about.html\n'
+              + '\n## 姊妹站\n'
+              + '- [節能補助王](https://web7.subsidyking.tw/)：節能設備、ESCO 與能源署補助\n'
+              + '- [補助王](https://www.subsidyking.tw/)\n'
+              + f'\n## 維護與聯絡\n- 維護單位：仁禾資訊管理\n- Email：{EMAIL}\n- Line 帳號：tommyliu2009\n- 資料核對日：{CHECKED}\n')
     print(f"建置完成（PREVIEW={PREVIEW}，輸出到 {OUT}）：{len(pages)+1} 頁；補助 {len(ITEMS)} 筆；公告 {len(NEWS['items'])} 則；新聞 {len(PRESS['items'])} 則")
 
 if __name__ == '__main__':

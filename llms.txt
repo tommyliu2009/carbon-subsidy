@@ -10,5 +10,20 @@
 - 申請攻略與FAQ: https://web4.subsidyking.tw/guide.html
 - 關於本站與資料來源: https://web4.subsidyking.tw/about.html
 
-聯絡：tommyliu2009@gmail.com
-資料核對日：2026-12-06
+## 資料來源
+- 全國法規資料庫：氣候變遷因應法、溫室氣體減量技術及氣候變遷調適補助辦法
+- 環境部主管法規：碳費收費辦法、自主減量計畫管理辦法、溫室氣體管理基金專案貸款信用保證及利息補貼實施要點
+- 環境部氣候變遷署：碳費專區、溫室氣體管理基金支用專區、補助公告專區
+- 環境部新聞專區：碳費徵收費率與費率檢討相關公告
+- 新聞區：各媒體公開 RSS 與 Google News RSS 關鍵字搜尋（僅標題與連結）
+- 各來源核對日期詳見 https://web4.subsidyking.tw/about.html
+
+## 姊妹站
+- [節能補助王](https://web7.subsidyking.tw/)：節能設備、ESCO 與能源署補助
+- [補助王](https://www.subsidyking.tw/)
+
+## 維護與聯絡
+- 維護單位：仁禾資訊管理
+- Email：tommyliu2009@gmail.com
+- Line 帳號：tommyliu2009
+- 資料核對日：2026-12-06
