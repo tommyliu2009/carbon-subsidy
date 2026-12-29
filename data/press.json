@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T05:35:05+08:00",
- "last_run_at": "2026-12-29T05:35:05+08:00",
+ "updated_at": "2026-12-30T05:35:05+08:00",
+ "last_run_at": "2026-12-30T05:35:05+08:00",
  "keep_days": 90,
  "rejected_by_rule": {},
  "per_source": {
@@ -9,8 +9,8 @@
    "url": "https://www.moenv.gov.tw/",
    "kind": "official",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 15,
    "kept": 0,
    "error": ""
@@ -20,8 +20,8 @@
    "url": "https://feeds.feedburner.com/rsscna/politics",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -31,8 +31,8 @@
    "url": "https://feeds.feedburner.com/rsscna/finance",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -42,8 +42,8 @@
    "url": "https://feeds.feedburner.com/rsscna/local",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -53,8 +53,8 @@
    "url": "https://feeds.feedburner.com/rsscna/lifehealth",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -64,8 +64,8 @@
    "url": "https://feeds.feedburner.com/rsscna/technology",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -75,8 +75,8 @@
    "url": "https://news.ltn.com.tw/rss/business.xml",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 40,
    "kept": 0,
    "error": ""
@@ -86,8 +86,8 @@
    "url": "https://udn.com/rssfeed/news/2/0?ch=news",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -97,8 +97,8 @@
    "url": "https://udn.com/rssfeed/news/2/6644?ch=news",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -108,8 +108,8 @@
    "url": "https://money.udn.com/rssfeed/news/1001/5591?ch=money",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 20,
    "kept": 0,
    "error": ""
@@ -119,8 +119,8 @@
    "url": "https://news.pts.org.tw/xml/newsfeed.xml",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 25,
    "kept": 0,
    "error": ""
@@ -130,8 +130,8 @@
    "url": "https://newtalk.tw/rss/all",
    "kind": "rss",
    "ok": true,
-   "fetched_at": "2026-12-29T05:35:05+08:00",
-   "last_ok_at": "2026-12-29T05:35:05+08:00",
+   "fetched_at": "2026-12-30T05:35:05+08:00",
+   "last_ok_at": "2026-12-30T05:35:05+08:00",
    "parsed": 100,
    "kept": 0,
    "error": ""
@@ -1591,20 +1591,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkV3A1bFQ3Q1pFNDI1SE0zZzZFRDBLTnMtcHBYaHJyQ09qNDdxU0x3Wk81OGtCUFh2QTFIOXFFSUhwNU9TLUxaWUJJUC1NRTVteHpkRnM1MzA0ZjhHVmZ0VmJ30gFnQVVfeXFMTmlpdUxOZmRnQnkwa1dSb1lnNEpwd0lxcXA1VVVSYkRZMkdPaUdRT1FCWUZ4anM3aWszVUxScGVMemIzWmxwN3pKazl0TTd5Tk41cjBnRUNvYlA4RVFCTFN3UThZWVIzVQ?oc=5",
    "keywords": [
     "碳費"
-   ],
-   "topics": [
-    "碳費"
-   ],
-   "source_id": "gn-0"
-  },
-  {
-   "title": "范建得觀點：台灣碳費與排放交易制度的協調設計─ 從複合式碳定價架構到實證導向的制度收斂",
-   "media": "風傳媒",
-   "date": "2026-09-30",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLVzk4N1NsRTBNWTRsV3VDVVZIeWhUMTFxVDJJcmhqUXRrUWc3Y3ZXYkpaQjNmc2YxMXpSRm9rTXdIMF9NX29mTEQ3dTJTZw?oc=5",
-   "keywords": [
-    "碳費",
-    "碳定價"
    ],
    "topics": [
     "碳費"
