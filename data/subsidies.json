@@ -1,11 +1,11 @@
 {
  "meta": {
   "built_from": "subsidies_latest.json",
-  "shared_generated_at": "2026-12-31T04:06:04+08:00",
+  "shared_generated_at": "2027-01-01T04:02:28+08:00",
   "curated_verified_on": "2026-12-06",
-  "built_at": "2026-12-31T05:35:13+08:00",
-  "count_main": 9,
-  "count_other": 13
+  "built_at": "2027-01-01T05:35:13+08:00",
+  "count_main": 8,
+  "count_other": 12
  },
  "items": [
   {
@@ -180,7 +180,7 @@
    "source_url": "https://www.cca.gov.tw/information-service/subsidy/34400.html",
    "source_label": "原始公告／法規（經補助王資料核對）",
    "published": "2026-03-02",
-   "data_date": "2026-12-31",
+   "data_date": "2027-01-01",
    "section": "main",
    "fund": "unverified",
    "fund_note": "直接由環境部／氣候署辦理，但官方公告未載明經費是否由溫室氣體管理基金支應：未經核實。",
@@ -220,57 +220,6 @@
    "level": "中央"
   },
   {
-   "id": "sk-643336",
-   "name": "115年度冷卻行動創新示範補助計畫（修正版）",
-   "org": "環境部氣候變遷署",
-   "audience": [
-    "企業",
-    "學校"
-   ],
-   "audience_text": "法人（醫院、學校、旅館、商辦、工廠等）；第三類為高溫脆弱照顧機構",
-   "status": "已截止",
-   "deadline": "2026-11-30",
-   "deadline_text": "",
-   "summary": "氣候署官方公告（發布115-09-08）：第一、二類已於115年10月15日截止；第三類（長照等高溫脆弱場域）即日起至115年11月30日。每案最高500萬元。",
-   "source_url": "https://www.cca.gov.tw/information-service/subsidy/35420.html",
-   "source_label": "原始公告／法規（經補助王資料核對）",
-   "published": "2026-09-08",
-   "data_date": "2026-11-30",
-   "section": "main",
-   "fund": "unverified",
-   "fund_note": "直接由環境部／氣候署辦理，但官方公告未載明經費是否由溫室氣體管理基金支應：未經核實。",
-   "kind": "公告",
-   "origin": "shared",
-   "link_status": "正常",
-   "why": "",
-   "level": "中央"
-  },
-  {
-   "id": "sk-960016",
-   "name": "彰化縣政府輔導工廠低碳及智慧化轉型改善補助",
-   "org": "彰化縣政府經濟暨綠能發展處",
-   "audience": [
-    "企業"
-   ],
-   "audience_text": "彰化縣登記之中小企業製造業工廠",
-   "status": "開放中",
-   "deadline": "2026-12-31",
-   "deadline_text": "",
-   "summary": "補助利息、碳盤查、儲能及低碳智慧化設備改善；申請期間自115年3月1日起至115年12月31日或經費用罄止。",
-   "source_url": "https://lawsearch.chcg.gov.tw/GLRSNEWSOUT/LawContent.aspx?id=GL000468",
-   "source_label": "原始公告／法規（經補助王資料核對）",
-   "published": "2026-03-01",
-   "data_date": "2026-12-31",
-   "section": "other",
-   "fund": "other",
-   "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
-   "kind": "公告",
-   "origin": "shared",
-   "link_status": "正常",
-   "why": "縣府的工廠低碳轉型補助。",
-   "level": "地方"
-  },
-  {
    "id": "sk-548328",
    "name": "116年度以人文社會為核心建構淨零社會力計畫",
    "org": "國家科學及技術委員會人文及社會科學研究發展處",
@@ -285,7 +234,7 @@
    "source_url": "https://www.nstc.gov.tw/hum/ch/detail/04d5e256-29b2-4844-941d-16eb3b4fbef6",
    "source_label": "原始公告／法規（經補助王資料核對）",
    "published": "",
-   "data_date": "2026-12-31",
+   "data_date": "2027-01-01",
    "section": "other",
    "fund": "other",
    "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
@@ -310,7 +259,7 @@
    "source_url": "https://assist.nat.gov.tw/wSite/ct?ctNode=231&mp=2&xItem=289680",
    "source_label": "原始公告／法規（經補助王資料核對）",
    "published": "",
-   "data_date": "2026-12-31",
+   "data_date": "2027-01-01",
    "section": "other",
    "fund": "other",
    "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
@@ -498,31 +447,6 @@
    "level": "中央"
   },
   {
-   "id": "sk-602283",
-   "name": "臺北市產業發展獎勵補助計畫（SITI）－主題式研發（115年第1次：淨零科技）",
-   "org": "臺北市政府產業發展局",
-   "audience": [
-    "企業"
-   ],
-   "audience_text": "設籍臺北市且設立滿1年之公司、商業",
-   "status": "已截止",
-   "deadline": "2026-06-30",
-   "deadline_text": "",
-   "summary": "以淨零科技為主軸、須於臺北市場域驗證；每案補助200萬元（總經費至少400萬），預計15案；115/6/1至6/30受理，已截止。",
-   "source_url": "https://www.industry-incentive.taipei/news_detail/460",
-   "source_label": "原始公告／法規（經補助王資料核對）",
-   "published": "",
-   "data_date": "2026-11-15",
-   "section": "other",
-   "fund": "other",
-   "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
-   "kind": "公告",
-   "origin": "shared",
-   "link_status": "連線失敗（連續）",
-   "why": "臺北市的淨零科技主題研發補助。",
-   "level": "地方"
-  },
-  {
    "id": "sk-793827",
    "name": "原住民族經濟永續發展計畫－116-117年度低碳或碳匯示範場域建置計畫",
    "org": "原住民族委員會",
@@ -547,6 +471,31 @@
    "link_status": "正常",
    "why": "原民會的低碳／碳匯示範場域計畫。",
    "level": "中央"
+  },
+  {
+   "id": "sk-960016",
+   "name": "彰化縣政府輔導工廠低碳及智慧化轉型改善補助",
+   "org": "彰化縣政府經濟暨綠能發展處",
+   "audience": [
+    "企業"
+   ],
+   "audience_text": "彰化縣登記之中小企業製造業工廠",
+   "status": "已截止",
+   "deadline": "2026-12-31",
+   "deadline_text": "",
+   "summary": "補助利息、碳盤查、儲能及低碳智慧化設備改善；申請期間自115年3月1日起至115年12月31日或經費用罄止。",
+   "source_url": "https://lawsearch.chcg.gov.tw/GLRSNEWSOUT/LawContent.aspx?id=GL000468",
+   "source_label": "原始公告／法規（經補助王資料核對）",
+   "published": "2026-03-01",
+   "data_date": "2026-12-31",
+   "section": "other",
+   "fund": "other",
+   "fund_note": "其他單位辦理，非溫室氣體管理基金項目（經費來源未經核實）。",
+   "kind": "公告",
+   "origin": "shared",
+   "link_status": "正常",
+   "why": "縣府的工廠低碳轉型補助。",
+   "level": "地方"
   },
   {
    "id": "sk-757650",
